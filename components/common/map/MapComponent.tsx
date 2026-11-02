@@ -39,7 +39,11 @@ const MapComponent: React.FC<MapComponentProps> = ({ location, height }) => {
       zoom={4}
       scrollWheelZoom={true}
     >
-      <TileLayer url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png" />
+      {/* <TileLayer url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png" /> */}
+      <TileLayer
+        url="https://maps.wikimedia.org/osm-intl/{z}/{x}/{y}.png?lang=en"
+        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      />
       {location?.map((loc, index) => (
         <Marker
           icon={icon}
