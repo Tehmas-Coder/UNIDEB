@@ -1,0 +1,87 @@
+--------------------------------------------Bullets-----------------------------------------------
+
+<div class="bg-[#22C55E14] p-6 rounded-xl">
+    <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span></span></p>
+    <br />
+    <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span></span></p>
+    <br />
+    <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span></span></p>
+</div>
+
+--------------------------------------------Numbers-----------------------------------------------
+
+<div class="bg-[#22C55E14] p-6 rounded-xl">
+    <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#22C55E] mr-2">1.</span><span></span></p>
+    <br />
+    <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#22C55E] mr-2">2.</span><span></span></p>
+</div>
+
+--------------------------------------------Image-----------------------------------------------
+
+<div class="w-full flex justify-center items-center">
+    <img src="" alt="" />
+</div>
+
+---------------------------------------------Table------------------------------------------------
+
+<table class="w-full overflow-x-auto timeline-table">
+    <thead>
+    <tr>
+        <th></th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td></td>
+    </tr>
+    </tbody>
+</table>
+
+//green 22C55E14
+//purple  8A38F514
+//blue F3F8FF, 1877F7
+//orange E57E0014
+//turquoise 1AFCF1/[0.08]
+
+-----------------------------------------------Steps-----------------------------------------------
+
+<div class="flex items-start sm:items-center gap-2">
+    <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0"></p>
+    <h3></h3>
+</div>
+
+----------------------------------------------Image & Text-----------------------------------------
+
+// Remove the outer div if background color is not required
+// For flags keep h-5 w-8
+
+<div class="flex items-center gap-2">
+    <div class="bg-[#22C55E14] p-2 rounded-md">
+        <img src="" alt="" class="h-6 w-6 object-cover"/>
+    </div>
+    <h3></h3>
+</div>
+
+---------------------------------------------Ending Footer--------------------------------------------
+
+<div class="bg-[#E57E0014] p-10 rounded-[2.1rem]">
+          <div class="flex items-center gap-2">
+            <img src="" alt="" class="h-6 w-10 object-cover"/>
+            <p></p>
+          </div>
+          <br />
+          <div class="flex items-center gap-2">
+            <img src="/new-blog-articles/stipendium-hungaricum-scholarship-process-for-bangladeshi-students/location-icon.png" alt="location icon" class="h-6 w-6 object-cover"/>
+            <p><strong>Address</strong>: </p>
+          </div>
+          <br />
+          <div class="flex items-center gap-2">
+            <img src="/new-blog-articles/stipendium-hungaricum-scholarship-process-for-bangladeshi-students/phone-icon.png" alt="phone icon" class="h-6 w-6 object-cover"/>
+            <p><strong>Mobile</strong>: </p>
+          </div>
+          <br />
+          <div class="flex items-center gap-2">
+            <img src="/new-blog-articles/stipendium-hungaricum-scholarship-process-for-bangladeshi-students/mail-icon.png" alt="mail icon" class="h-6 w-6 object-cover"/>
+            <p><strong>Email</strong>: </p>
+          </div>
+        </div>

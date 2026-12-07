@@ -2,6 +2,7 @@ import React from "react";
 import Card from "@/components/blogpagecomponents/Card";
 import blogdata from "@/components/blogpagecomponents/blogdata.json";
 import Link from "next/link";
+import newBlogsData from "@/components/blogpagecomponents/blog-data";
 
 import { Metadata } from "next";
 
@@ -50,6 +51,9 @@ interface Article {
 
 const Page: React.FC = () => {
   const articles: Article[] = blogdata.articles;
+  const newBlogArticles = newBlogsData;
+
+  const allArticles = [...newBlogArticles, ...articles];
 
   return (
     <>
@@ -58,11 +62,16 @@ const Page: React.FC = () => {
       </div>
       <div className="flex item-center justify-center">
         <div className="grid font-nunito grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-6 md:px-8">
-          {articles.map((article) => (
-            <Link key={article.id} href={`/blog/blog-details/${article.slug}`}>
-              <Card card={article} />
-            </Link>
-          ))}
+          {allArticles
+            .filter((article) => article.id < 103 || article.id > 109)
+            .map((article) => (
+              <Link
+                key={article.id}
+                href={`/blog/blog-details/${article.slug}`}
+              >
+                <Card card={article} />
+              </Link>
+            ))}
         </div>
       </div>
     </>

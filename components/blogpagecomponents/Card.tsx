@@ -31,7 +31,7 @@ interface CardData {
   authorpic: string;
   date: string;
   readTime: string;
-  content: ArticleContent[];
+  content: ArticleContent[] | string;
   image: string;
   comments: number;
 }

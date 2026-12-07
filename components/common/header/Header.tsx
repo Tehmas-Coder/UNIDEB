@@ -17,7 +17,8 @@ const Header: React.FC = () => {
     <>
       {pathname !== "/google-ads/" &&
         pathname !== "/ads-ind/" &&
-        pathname !== "/thank-you/" && (
+        pathname !== "/thank-you/" &&
+        !pathname.startsWith("/blog/blog-details/") && (
           <>
             <div
               className={`hidden lg:${
@@ -25,7 +26,7 @@ const Header: React.FC = () => {
               } relative z-10 flex`}
             >
               <div className="h-[90px] bg-[#144438] text-white border-t border-[#144438] font-sans text-[13px] flex font-semibold justify-between items-center px-32">
-                <TopNavBar />
+                <TopNavBar pathname={pathname} />
               </div>
             </div>
             <div className="block lg:hidden px-0 h-[75px] bg-[#F5B418] relative z-10">

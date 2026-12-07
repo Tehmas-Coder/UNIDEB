@@ -50,28 +50,26 @@ const DeadlinesComponent = () => {
           <div>
             <div>
               <h2 className="my-3 font-semibold text-xl text-[#155744]">
-                For February 2027 intake:
+                For September 2027 intake:
               </h2>
               <ul>
-                <li className="list-disc">
-                  Medical programs (only Basic Medicine Course II): 1st November
-                  2026
-                </li>
-                <li className="list-disc">
-                  Other non-medical programs, Master’s programs, and PhD
-                  programs: 1st November 2026
-                </li>
+                <li className="list-disc">PhD programs: 15th May 2027</li>
+                <li className="list-disc">All other programs: 15th May 2027</li>
               </ul>
             </div>
 
             <div>
               <h2 className="my-3 font-semibold text-xl text-[#155744]">
-                For September 2026/2027 intake:
+                For February 2028 intake:
               </h2>
               <ul>
-                <li className="list-disc">PhD programs: 15th May 2026</li>
                 <li className="list-disc">
-                  All other programs: 15th June 2026
+                  Medical programs (only Basic Medicine Course II): 1st November
+                  2027
+                </li>
+                <li className="list-disc">
+                  Other non-medical programs, Master’s programs, and PhD
+                  programs: 1st November 2027
                 </li>
               </ul>
             </div>
@@ -305,7 +303,8 @@ const DeadlinesComponent = () => {
               FAO-Hungarian Government Scholarship Programme 2025 - 2026
             </h2>
             <ul className="list-disc px-6 text-lg">
-              <li>Application Deadline: Open until 28 Feb, 2025</li>
+              {/* <li>Application Deadline: Open until 28 Feb, 2025</li> */}
+              <li>Application Deadline: Closed</li>
             </ul>
           </div>
 

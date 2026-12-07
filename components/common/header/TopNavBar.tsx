@@ -72,7 +72,11 @@ const linkData: LinkItem[] = [
   },
 ];
 
-const TopNavBar: React.FC = () => {
+type Props = {
+  pathname: string;
+};
+
+const TopNavBar: React.FC<Props> = ({ pathname }) => {
   const [openDropdown, setOpenDropdown] = useState<number | null>(null);
 
   const handleDropdownEnter = (index: number) => {
@@ -84,21 +88,23 @@ const TopNavBar: React.FC = () => {
   };
 
   return (
-    <>
+    <div
+      className={`flex items-center mx-auto ${pathname === "/test/" ? "sm:bg-[#86868666] mt-6 rounded-2xl h-[70px]" : "h-[90px]"}`}
+    >
       <div className="flex justify-center items-center m-8">
         <img
           src="/logo uod regional office.png"
           className=""
-          width={200}
+          width={pathname === "/test/" ? 150 : 200}
           alt="uni-logo"
         />
       </div>
 
-      <div className="flex justify-center  h-full">
+      <div className="flex justify-center h-full">
         {linkData.map((link, index) => (
           <Link key={index} href={link.href}>
             <div
-              className={`relative group h-full min-w-[120px] justify-center border-t-[8px] border-[#144438] hover:text-white hover:border-[#155744] px-4  flex items-center`}
+              className={`relative group h-full min-w-[150px] justify-center border-t-[8px] ${pathname === "/test/" ? "border-none text-white text-sm" : "border-[#144438]"} hover:text-white hover:border-[#155744] px-4 flex items-center`}
               onMouseEnter={() => handleDropdownEnter(index)}
               onMouseLeave={handleDropdownLeave}
             >
@@ -141,7 +147,7 @@ const TopNavBar: React.FC = () => {
           </Link>
         ))}
       </div>
-    </>
+    </div>
   );
 };
 

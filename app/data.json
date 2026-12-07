@@ -9,28 +9,28 @@
 
     "EventsData": [
       {
-        "title": "Najah Dubai",
-        "description": "Join us at Najah Dubai and speak with our representatives about studying at the University of Debrecen and beginning your application journey.",
+        "title": "Medical Doorway School Visit",
+        "description": "The Medical Doorway team plans to meet students at Nord Anglia School Dubai and provide information about medical studies at the University of Debrecen.",
         "year": "2026",
-        "month": "Oct",
-        "date": "25-27",
+        "month": "Nov",
+        "date": "13",
         "location": "Dubai, UAE"
       },
       {
-        "title": "Najah Al Ain",
-        "description": "Visit our stand at Najah Al Ain to learn about the University of Debrecen’s programmes, admissions process, scholarships, and international student experience.",
+        "title": "Medical Doorway School Visit",
+        "description": "We will meet students at GEMS Wellington Academy to discuss medical programmes, entry requirements, and study opportunities at the University of Debrecen.",
         "year": "2026",
         "month": "Nov",
-        "date": "02-03",
-        "location": "Al Ain, UAE"
+        "date": "14",
+        "location": "Dubai, UAE"
       },
       {
-        "title": "Free Webinar",
-        "description": "Meet the official representative and learn about programmes, admissions, and study opportunities at the University of Debrecen.",
+        "title": "Najah Qatar",
+        "description": "Meet our representatives at Najah Qatar to learn more about programmes, admissions, scholarships, and student life at the University of Debrecen.",
         "year": "2026",
         "month": "Nov",
-        "date": "07",
-        "location": "UAE"
+        "date": "14-16",
+        "location": "Najah, Qatar"
       }
     ],
 
@@ -115,14 +115,14 @@
 
     "Deadlines": [
       {
-        "date": "1",
-        "month": "NOV 2026",
+        "date": "15",
+        "month": "MAY 2027",
         "discipline": "PhD",
         "program": "Programs"
       },
       {
-        "date": "1",
-        "month": "NOV 2026",
+        "date": "15",
+        "month": "MAY 2027",
         "discipline": "All Other",
         "program": "Programs"
       }
@@ -1461,6 +1461,71 @@
               {
                 "heading": "Short description: ",
                 "context": "The training objective of the Chemical Engineering MSc is to improve the supply of engineering professionals, and to keep those with BSc degree from migrating. Our objective is to train professionals who possess the general knowledge, technical intelligence and the basics of natural, social and engineering sciences, which are essential for the practice of the chosen profession.",
+                "bullets": []
+              }
+            ]
+          },
+          {
+            "title": "Artificial Intelligence, MSc",
+            "text": [
+              {
+                "heading": "Artificial Intelligence, MSc",
+                "context": "",
+                "bullets": []
+              },
+              {
+                "heading": "Faculty: ",
+                "context": "Informatics",
+                "bullets": []
+              },
+              {
+                "heading": "Academic discipline: ",
+                "context": "Computer Science",
+                "bullets": []
+              },
+              {
+                "heading": "Qualification: ",
+                "context": "MSc in Artificial Intelligence",
+                "bullets": []
+              },
+              {
+                "heading": "Starting date: ",
+                "context": "September",
+                "bullets": []
+              },
+              {
+                "heading": "Language requirements: ",
+                "context": "Upper-B2 level English proficiency (TOEFL 547 / IELTS 6.0)",
+                "bullets": []
+              },
+              {
+                "heading": "Academic requirements: ",
+                "context": "Bachelor’s degree in Computer Science, Computer Engineering, or Business Informatics. Applicants with other degrees must have at least 50 credits in Mathematics and Computer Science (20 credits) and Information Technology (30 credits). At least 30 credits from the listed fields are required for admission. Any missing credits must be completed within two semesters alongside the master’s studies.",
+                "bullets": []
+              },
+              {
+                "heading": "Duration: ",
+                "context": "4 semesters",
+                "bullets": []
+              },
+              {
+                "heading": "ECTS: ",
+                "context": "120",
+                "bullets": []
+              },
+              {
+                "heading": "Tuition fee: ",
+                "context": "7,500 USD/year",
+                "bullets": []
+              },
+              {
+                "heading": "Other fees: ",
+                "context": "Application fee 150 USD, entrance procedure fee 350 USD (covers examination and interview). Both fees are non-refundable.",
+                "bullets": []
+              },
+              {
+                "heading": "Short description: ",
+                "context": "The Artificial Intelligence, MSc program at the University of Debrecen aims to train professionals who understand, develop, and apply artificial intelligence systems. Building on a strong theoretical foundation, students develop the knowledge and skills required to develop, create, implement, operate, and maintain AI solutions at a high level, both independently and as part of a team. The program also prepares students to meet industrial demands through advanced technical knowledge, collaboration, modelling, and research skills. Graduates can pursue careers in artificial intelligence, machine learning, AI engineering, research and development, and related fields, or continue their studies at the doctoral level.",
                 "bullets": []
               }
             ]

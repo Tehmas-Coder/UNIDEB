@@ -8,7 +8,7 @@
           "representative": "Syeda Wafa Gillani",
           "address": "1st Floor, Above Askari Bank, Tulip Service Road, Main Grand Trunk Rd, DHA Phase II, Islamabad, Pakistan",
           "tel": "+92 51 6101958",
-          "mobile": "+92 333 0594777",
+          "mobile": "+92 333 9181925",
           "email": "pakistan.info@reps.unideb.hu",
           "website": "https://southasia.edu.unideb.hu/",
           "Timing": "10:00 AM - 6:00 PM",
@@ -382,6 +382,23 @@
           "Timing": "10:00 AM - 6:00 PM",
           "lat": "24.56",
           "long": "90.39"
+        }
+      ]
+    },
+    {
+      "country": "Qatar",
+      "locations": [
+        {
+          "organizationName": "University of Debrecen Southasia Regional Office",
+          "representative": "Shazna Niyaz",
+          "address": "Office No. 1407, 14th Floor, Jumeirah Business Center 2, Cluster V, Jumeirah Lake Towers (JLT), Al Thanyah Fifth, Dubai, UAE",
+          "tel": "+971 4 572 6484",
+          "mobile": "+971 50 844 8117",
+          "email": "qatar@reps.unideb.hu",
+          "website": "https://southasia.edu.unideb.hu/",
+          "Timing": "10:00 AM - 6:00 PM",
+          "lat": "25.5",
+          "long": "51.25"
         }
       ]
     }
