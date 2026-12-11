@@ -288,31 +288,31 @@ const newBlogsData = [
         <h3>Medical programmes (Medicine, Dentistry, Pharmacy)</h3>
         <br />
         <div class="w-full flex justify-center items-center">
-          <img src="" alt="" />
+          <img src="/new-blog-articles/september-2027-intake-at-university-of-debrecen/medical-programs.png" alt="medical program" />
         </div>
         <br />
         <h3>Non-medical Bachelor's programmes</h3>
         <br />
         <div class="w-full flex justify-center items-center">
-          <img src="" alt="" />
+          <img src="/new-blog-articles/september-2027-intake-at-university-of-debrecen/non-medical-programs.png" alt="non-medical program" />
         </div>
         <br />
         <h3>Master's programmes</h3>
         <br />
         <div class="w-full flex justify-center items-center">
-          <img src="" alt="" />
+          <img src="/new-blog-articles/september-2027-intake-at-university-of-debrecen/master-program.png" alt="master program" />
         </div>
         <br />
         <h3>PhD programmes</h3>
         <br />
         <div class="w-full flex justify-center items-center">
-          <img src="" alt="" />
+          <img src="/new-blog-articles/september-2027-intake-at-university-of-debrecen/phd-program.png" alt="phd program" />
         </div>
         <br />
         <h3>English language</h3>
         <br />
         <div class="w-full flex justify-center items-center">
-          <img src="" alt="" />
+          <img src="/new-blog-articles/september-2027-intake-at-university-of-debrecen/english-program.png" alt="english language" />
         </div>
         <br />
         <h3>Study gap limits</h3>

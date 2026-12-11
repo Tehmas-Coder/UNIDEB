@@ -9,6 +9,7 @@ import { Metadata } from "next";
 import { Table } from "antd";
 import newBlogsData from "@/components/blogpagecomponents/blog-data";
 import NewBlogComponent from "@/components/blogpagecomponents/NewBlogComponent";
+import NewBlogContactForm from "@/components/blogpagecomponents/NewBlogContactForm";
 
 type Props = {
   params: { slug: string };
@@ -242,7 +243,10 @@ const ArticleDetailPage = ({ params }: { params: { slug: string } }) => {
             </div>
           </div>
         ) : (
-          <NewBlogComponent newBlogArticle={newBlogArticle} />
+          <>
+            <NewBlogComponent newBlogArticle={newBlogArticle} />
+            <NewBlogContactForm />
+          </>
         ))}
     </>
   );
