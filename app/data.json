@@ -9,29 +9,22 @@
 
     "EventsData": [
       {
-        "title": "Medical Doorway School Visit",
-        "description": "The Medical Doorway team plans to meet students at Nord Anglia School Dubai and provide information about medical studies at the University of Debrecen.",
-        "year": "2026",
-        "month": "Nov",
-        "date": "13",
-        "location": "Dubai, UAE"
+        "title": "University of Debrecen Admissions Webinar",
+        "description": "Join our free webinar at 5:30 PM IST to meet a representative from the University of Debrecen and learn about academic programs, admission requirements, tuition fees and study opportunities in Hungary.",
+        "year": "2027",
+        "month": "Jan",
+        "date": "08",
+        "location": "India (Online)"
       },
       {
-        "title": "Medical Doorway School Visit",
-        "description": "We will meet students at GEMS Wellington Academy to discuss medical programmes, entry requirements, and study opportunities at the University of Debrecen.",
-        "year": "2026",
-        "month": "Nov",
-        "date": "14",
-        "location": "Dubai, UAE"
-      },
-      {
-        "title": "Najah Qatar",
-        "description": "Meet our representatives at Najah Qatar to learn more about programmes, admissions, scholarships, and student life at the University of Debrecen.",
-        "year": "2026",
-        "month": "Nov",
-        "date": "14-16",
-        "location": "Najah, Qatar"
+        "title": "University of Debrecen Admissions Webinar",
+        "description": "Join our free webinar at 1:00 PM GST with Shazna Niyaz, Regional International Manager at the University of Debrecen, to explore academic programs, admission procedures and study opportunities in Hungary.",
+        "year": "2027",
+        "month": "Jan",
+        "date": "09",
+        "location": "Dubai, UAE (Online)"
       }
+     
     ],
 
     "Overview": {

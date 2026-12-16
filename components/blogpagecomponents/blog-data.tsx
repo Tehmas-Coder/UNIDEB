@@ -4278,7 +4278,7 @@ const newBlogsData = [
         <br />
         <p>Under the agreement with Hungary, HEC can nominate for up to 400 scholarships a year. In the 2026/27 call, the seats were split like this:</p>
         <br />
-        table class="w-full overflow-x-auto timeline-table">
+        <table class="w-full overflow-x-auto timeline-table">
           <thead>
           <tr>
               <th>Level</th>
