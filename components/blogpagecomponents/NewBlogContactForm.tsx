@@ -10,7 +10,7 @@ import { Button, Form, Input, Select, Space, Tooltip } from "antd";
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
 import TextArea from "antd/es/input/TextArea";
-import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube } from "react-icons/fa";
 import { FaX } from "react-icons/fa6";
 
 const NewBlogContactForm = () => {
@@ -99,21 +99,48 @@ const NewBlogContactForm = () => {
             <LineOutlined /> Connect with us:
           </p>
           <div className="mt-2 flex gap-6">
-            <div className="inline-flex rounded-lg bg-[#FFFFFF14] p-2">
+            <a
+              href="https://www.facebook.com/UODHROSA?mibextid=ZbWKwL"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="inline-flex rounded-lg bg-[#FFFFFF14] p-2"
+            >
               <FaFacebookF />
-            </div>
+            </a>
 
-            <div className="inline-flex rounded-lg bg-white font-bold p-2 text-[#EE8924]">
-              <FaX />
-            </div>
+            <a
+              href="https://www.youtube.com/@UODHSA"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="inline-flex rounded-lg bg-[#FFFFFF14] p-2"
+            >
+              <FaYoutube />
+            </a>
 
-            <div className="inline-flex rounded-lg bg-[#FFFFFF14] p-2">
+            <a
+              href="https://www.linkedin.com/company/university-of-debrecen-regional-office-south-asia/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="inline-flex rounded-lg bg-[#FFFFFF14] p-2"
+            >
               <FaLinkedinIn />
-            </div>
-
-            <div className="inline-flex rounded-lg bg-[#FFFFFF14] p-2">
+            </a>
+            
+            <a
+              href="https://www.instagram.com/uod_sa?igshid=OGQ5ZDc2ODk2ZA%3D%3D"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="inline-flex rounded-lg bg-[#FFFFFF14] p-2"
+            >
               <FaInstagram />
-            </div>
+            </a>
+
+
+            
           </div>
         </div>
       </div>

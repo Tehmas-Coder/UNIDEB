@@ -25,13 +25,13 @@ export const metadata: Metadata = {
 
 const page = () => {
   const scholarshipNames = [
-    "UD International Scholarship - closed",
-    "Stipendium Hungaricum Scholarship - closed",
+    "Stipendium Hungaricum Scholarship 2027/2028 – open",
+    "UD International Scholarship – closed",
     // "Scholarship for Christian Young People (SCYP)",
     // "Siblings Discount",
     // "Academic Scholarship",
-    "FAO–Hungarian Government Scholarship Programme 2026–2027 - closed",
-    "Diaspora Scholarship - closed",
+    "FAO–Hungarian Government Scholarship Programme 2026–2027 – closed",
+    "Diaspora Scholarship – closed",
   ];
 
   const scholarshipData = data.ScholarshipData;
