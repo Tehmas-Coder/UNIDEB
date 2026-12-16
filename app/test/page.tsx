@@ -4,7 +4,7 @@ import NewBlogContactForm from "@/components/blogpagecomponents/NewBlogContactFo
 import React from "react";
 
 const Test = () => {
-  const article = newBlogsData[0];
+  const article = newBlogsData[3];
   return (
     <div>
       <NewBlogComponent newBlogArticle={article} key={article.id} />

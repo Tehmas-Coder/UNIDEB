@@ -69,8 +69,8 @@ const NewBlogComponent = ({ newBlogArticle }: Props) => {
           </p>
         </div>
       </div>
-      <div className="px-4 lg:px-32">
-        <div className="relative">
+      <div className="">
+        <div className="relative px-4 lg:px-32">
           <div className="lg:flex items-center gap-10 my-5 lg:my-10">
             {/* Title */}
             <div className="lg:w-[30%] font-nunito">
@@ -112,13 +112,8 @@ const NewBlogComponent = ({ newBlogArticle }: Props) => {
             <p>Back</p>
           </Link>
         </div>
-        <div className="lg:flex items-start gap-10 mb-20 h-screen overflow-hidden">
-          <div
-            className="mt-10 lg:mt-0 lg:w-[30%] p-5 bg-[#E57E0014] max-h-full overflow-y-scroll [&::-webkit-scrollbar]:w-1
-              [&::-webkit-scrollbar-track]:bg-transparent
-              [&::-webkit-scrollbar-thumb]:bg-gray-400
-              [&::-webkit-scrollbar-thumb]:rounded-full pr-2"
-          >
+        <div className="lg:flex items-start relative gap-10 mb-20 px-4 lg:px-32">
+          <div className="mt-10 lg:mt-0 lg:w-[30%] sticky top-0 p-5 bg-[#E57E0014]">
             <h2 className="text-[24px] font-urbanist font-semibold">
               In this Blog
             </h2>
@@ -196,12 +191,7 @@ const NewBlogComponent = ({ newBlogArticle }: Props) => {
               })}
             </div>
           </div>
-          <div
-            className="blog-detail-content lg:w-[70%] mt-6 lg:mt-0 h-full overflow-y-auto [&::-webkit-scrollbar]:w-1
-              [&::-webkit-scrollbar-track]:bg-transparent
-              [&::-webkit-scrollbar-thumb]:bg-gray-400
-              [&::-webkit-scrollbar-thumb]:rounded-full pr-2"
-          >
+          <div className="blog-detail-content lg:w-[70%] mt-6 lg:mt-0 h-full ">
             <div
               dangerouslySetInnerHTML={{
                 __html: newBlogArticle?.content || "",
