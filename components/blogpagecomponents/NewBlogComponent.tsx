@@ -117,7 +117,9 @@ const NewBlogComponent = ({ newBlogArticle }: Props) => {
             className="mt-10 lg:mt-0 lg:w-[30%] p-5 bg-[#E57E0014] max-h-full overflow-y-scroll [&::-webkit-scrollbar]:w-1
               [&::-webkit-scrollbar-track]:bg-transparent
               [&::-webkit-scrollbar-thumb]:bg-gray-400
-              [&::-webkit-scrollbar-thumb]:rounded-full pr-2"
+              [&::-webkit-scrollbar-thumb]:rounded-full pr-2
+              hidden sm:block
+              "
           >
             <h2 className="text-[24px] font-urbanist font-semibold">
               In this Blog
