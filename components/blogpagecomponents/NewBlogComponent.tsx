@@ -112,8 +112,8 @@ const NewBlogComponent = ({ newBlogArticle }: Props) => {
             <p>Back</p>
           </Link>
         </div>
-        <div className="lg:flex items-start relative gap-10 mb-20 px-4 lg:px-32">
-          <div className="mt-10 lg:mt-0 lg:w-[30%] sticky top-0 p-5 bg-[#E57E0014]">
+        <div className="lg:flex items-start relative gap-10 mb-20 px-4 lg:px-32 ">
+          <div className="mt-10 lg:mt-0 lg:w-[30%] sticky top-0 p-5 bg-[#E57E0014] hidden sm:block">
             <h2 className="text-[24px] font-urbanist font-semibold">
               In this Blog
             </h2>
