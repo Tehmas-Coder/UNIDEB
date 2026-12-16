@@ -62,16 +62,11 @@ const Page: React.FC = () => {
       </div>
       <div className="flex item-center justify-center">
         <div className="grid font-nunito grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-6 md:px-8">
-          {allArticles
-            .filter((article) => article.id < 103 || article.id > 109)
-            .map((article) => (
-              <Link
-                key={article.id}
-                href={`/blog/blog-details/${article.slug}`}
-              >
-                <Card card={article} />
-              </Link>
-            ))}
+          {allArticles.map((article) => (
+            <Link key={article.id} href={`/blog/blog-details/${article.slug}`}>
+              <Card card={article} />
+            </Link>
+          ))}
         </div>
       </div>
     </>
