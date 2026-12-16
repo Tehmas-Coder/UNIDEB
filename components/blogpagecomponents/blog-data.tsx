@@ -1,5 +1,1674 @@
 const newBlogsData = [
   {
+     id: 115,
+    title: "",
+    blogTitle:
+      "How to Apply to Debrecen Step by Step, Including the Application Fee",
+    slug: "how-to-apply-to-debrecen-step-step-including-the-application-fee",
+    author: "Ahsan Naseem",
+    authorpic: "/A.png",
+    date: "December 11, 2026",
+    readTime: "15 min read",
+    image:
+      "/new-blog-articles/masters's-programs-at-university-of-debrecen-fees-requirements-and-deadlines/university-of-debrecen-master's-programs-&-fees-cover-page-image.jpg",
+    innerimage:
+      "/new-blog-articles/masters's-programs-at-university-of-debrecen-fees-requirements-and-deadlines/university-of-debrecen-master's-programs-&-fees-detail-page-image.jpg",
+    comments: 4,
+    SEOdesc:
+      "",
+    SEOkeywords: "",
+    tags: [],
+    robots: "index, follow",
+    idNavigator: [
+      {
+        id: "1",
+        label: "Before You Apply to the University of Debrecen",
+        subheadings: [],
+      },
+      {
+        id: "2",
+        label: "Master's Admission Requirements",
+        subheadings: [],
+      },
+      {
+        id: "3",
+        label: "University of Debrecen Application Fee and Other Costs",
+        subheadings: [],
+      },
+      {
+        id: "4",
+        label: "What Happens After You Apply",
+        subheadings: [],
+      },
+     
+      {
+        id: "5",
+        label: "University of Debrecen Application Deadline 2027",
+        subheadings: [],
+      },
+      {
+        id: "6",
+        label: "Apply With Our South Asia Regional Office",
+        subheadings: [],
+      },
+      {
+        id: "FAQ",
+        label: "How to Apply to the University of Debrecen: FAQs",
+        subheadings: [],
+      },
+
+    ],
+    faqs: [
+      {
+        question: "How do I apply to the University of Debrecen?",
+        answer:
+          "Send our office your transcripts and certificates first. Once we confirm you qualify, send us your form, documents, and fee receipt.",
+      },
+      {
+        question: "How much is the University of Debrecen application fee?",
+        answer: "It is 150 USD, and it is not refunded. Ask us for the payment details before you send it.",
+      },
+      {
+        question: "What is the University of Debrecen application deadline for 2027?",
+        answer: "For September 2027, apply by 15 May 2027. The February 2027 deadline passed on 1 November 2026.",
+      },
+      {
+        question: "Is there an entrance fee as well?",
+        answer: "Yes, the entrance exam fee is 350 USD. It is refunded only if you cancel at least one week before the exam.",
+      },
+      {
+        question: "Which documents do I need to apply?",
+        answer: "You need the application form, certificates, transcripts, passport, CV, medical certificate, English proof, and fee receipt. Some programs ask for more.",
+      },
+      {
+        question: "Can I apply while I am still studying?",
+        answer: "Yes. Send your recent transcripts and expected graduation date, then send your certificate when you get it.",
+      },
+      {
+        question: "Can I apply to the University of Debrecen without IELTS?",
+        answer: "Yes, it is possible. IELTS is not compulsory, and you can show your English in other ways. Ask us what your program accepts.",
+      },
+      {
+        question: "How long does the admission process take?",
+        answer: "It depends on how soon your file is complete. Exam results usually come in 1 to 2 days, and your offer letter follows.",
+      },
+      {
+        question: "Can I apply from Bangladesh, India or Nepal?",
+        answer: "Yes. Our South Asia Regional Office is the university's representative for these countries and Sri Lanka.",
+      },
+      {
+        question: "Can I apply from Pakistan?",
+        answer: "Contact us first with your program and city. We will tell you the right route for your application.",
+      },
+      {
+        question: "When do I pay tuition?",
+        answer: "You pay after you receive your Letter of Acceptance. Visa students must pay before the university sends visa papers.",
+      },
+      {
+        question: "Do scholarship students pay the application fee?",
+        answer: "Scholarship applications such as Stipendium Hungaricum are free. They use their own system, so ask us how it works.",
+      },
+    ],
+
+    content: `
+        <div id="">
+          <p><strong>Do you want to study at the University of Debrecen? Are you not sure where to start?</strong></p>
+          <br />
+          <p>We are the university's South Asia Regional Office, and we help you apply.</p>
+          <br />
+
+          <p>Here is the short answer. Send us your documents. We check if you qualify. Then you submit your application form and fee to our team. For September 2027, apply by <strong>15 May 2027.</strong></p>
+          <br />
+        </div>
+
+      
+        <div class="w-full overflow-x-auto">
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Question</th>
+                <th>Answer</th>
+               
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Where do you apply?</td>
+                <td>Through our South Asia Regional Office</td>
+               
+              </tr>
+
+              <tr>
+                <td>What do you do first?</td>
+                <td>Send us your transcripts and certificates</td>
+               
+              </tr>
+
+              <tr>
+                <td>How much is the application fee?</td>
+                <td>150 USD, not refunded</td>
+               
+              </tr>
+               <tr>
+                <td>How much is the entrance procedure fee?</td>
+                <td>350 USD</td>
+               
+              </tr>
+               <tr>
+                <td>Deadline for September 2027</td>
+                <td>15 May 2027</td>
+               
+              </tr>
+
+            
+            </tbody>
+          </table>
+        </div>
+
+        <br />
+
+        <p><strong>Ready to start?</strong> <a href="https://southasia.edu.unideb.hu/contact/" target="_blank"  class="text-hyperlink">Contact Us</a> or email southasia@reps.unideb.hu.</p>
+        <br />
+        <h2>Before You Apply to the University of Debrecen</h2>
+        <br />
+        
+        <p>First, choose your program. Look at our <a href="https://southasia.edu.unideb.hu/foundation-program/" target="_blank"  class="text-hyperlink">Foundation</a>, <a href="https://southasia.edu.unideb.hu/undergraduate-program/" target="_blank"  class="text-hyperlink">Bachelor's</a>, <a href="https://southasia.edu.unideb.hu/graduate-program/" target="_blank"  class="text-hyperlink">Master's</a>, <a href="https://southasia.edu.unideb.hu/medical-study-program/" target="_blank"  class="text-hyperlink">medical</a> and <a href="https://southasia.edu.unideb.hu/doctoral-program/" target="_blank"  class="text-hyperlink">PhD</a> pages.</p>
+        <br />
+        <p></p>Not sure which one fits? Ask us.</p>
+        <br />
+        <h3>Documents you need</h3>
+        <br />
+                
+       <div class="bg-[#22C55E14] p-6 rounded-xl">
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Filled-in application form</span>
+          </p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Your school or degree certificate, with an English translation</span>
+          </p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Still in your final year? Your latest transcripts and predicted grades</span>
+          </p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Passport or other proof of citizenship</span>
+          </p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Short CV</span>
+          </p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Medical certificate</span>
+          </p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>English language proof</span>
+          </p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Receipt for your fee payment</span>
+          </p>
+        </div>
+          <br />
+          <p><strong>For a Master's,</strong> add a detailed CV, your Bachelor's degree, a detailed transcript and course descriptions.</p>
+          <br />
+          <p><strong>For a PhD,</strong> add your Master's degree and transcript, 2 recommendation letters and a research topic proposal.</p>
+
+          <br />
+          <h3>English proof</h3>
+          <br />
+          <p>IELTS or TOEFL is not compulsory. You can show your English in other ways:</p>
+          <br />
+          <div class="bg-[#F3F8FF] p-6 rounded-xl">
+            <p class="flex items-start whitespace-nowrap"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Another language certificate</span></p>
+            <br />
+            <p class="flex items-start whitespace-nowrap"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Good GED, SAT or ACT results</span></p>
+            <br />
+            <p class="flex items-start whitespace-nowrap"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>A certificate that says your earlier studies were in English</span></p>
+            <br />
+            <p class="flex items-start whitespace-nowrap"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>An online interview during your application</span></p>
+            <br />
+            <p class="whitespace-nowrap">Ask us which one your program accepts.</p>
+          </div>
+          <br />
+          <h3>Study gap rules</h3>
+          <br />
+          <p>A study gap is the time since you last studied. Check this before you pay anything.</p>
+          <br />
+
+          
+
+          <div class="w-full overflow-x-auto">
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>You are applying for</th>
+                <th>Pakistan, Bangladesh, Afghanistan, Syria, Myanmar or Yemen</th>
+                <th>Other countries</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Foundation or Bachelor's (non-medical)</td>
+                <td>Up to 2 years</td>
+                <td>Up to 4 years</td>
+              </tr>
+
+              <tr>
+                <td>Master's or PhD (non-medical)</td>
+                <td>Up to 4 years</td>
+                <td>Up to 6 years</td>
+              </tr>
+
+              <tr>
+                <td>Medicine and other medical first degrees</td>
+                <td>2 or 4 years, so ask us first</td>
+                <td>Up to 6 years</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <br />
+        <h2>How to Apply to the University of Debrecen: Step by Step</h2>
+        <br />
+        <!-- Step 1 -->
+        <div class="flex items-start sm:items-center gap-2">
+          <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">Step 1</p>
+          <h3>Send us your documents</h3>
+        </div>
+        <br />
+        <p>Email clear scans of your transcripts and certificates to southasia@reps.unideb.hu. Tell us your country and the program you want.</p>
+        <br />
+        <!-- Step 2 -->
+        <div class="flex items-start sm:items-center gap-2">
+          <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">Step 2</p>
+          <h3>Get Your Eligibility Result</h3>
+        </div>
+        <br />
+        <p>Our team checks your documents. Then we tell you if you qualify.</p>
+        <br />
+        <!-- Step 3 -->
+        <div class="flex items-start sm:items-center gap-2">
+          <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">Step 3</p>
+          <h3>Fill In The Application Form</h3>
+        </div>
+        <br />
+        <p><a href="https://southasia.edu.unideb.hu/download-app-form/" target="_blank"  class="text-hyperlink" class="text-blue-600 underline">Download the application form</a>. There is one for medical programs and one for non-medical programs.</p>
+        <br />
+        <!-- Step 4 -->
+        <div class="flex items-start sm:items-center gap-2">
+          <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">Step 4</p>
+          <h3>Pay Your Fees</h3>
+        </div>
+        <br />
+        <p>Pay the application fee, the entrance procedure fee or both. We tell you which ones apply to you and give you the payment details. Keep your receipt.</p>
+        <br />
+        <!-- Step 5 -->
+        <div class="flex items-start sm:items-center gap-2">
+          <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">Step 5</p>
+          <h3>Send Us Your Full Application</h3>
+        </div>
+        <br />
+        <p>Send the filled form, your documents and your fee receipt to our admissions team. If something is missing, we will tell you.</p>
+        <br />
+        <p><strong>Already applied?</strong> Do not send a second application. Contact us to change something.</p>
+        <br />
+        <h2>How To Pay The Application Fee</h2>
+        <br />
+
+          <div class="bg-[#8A38F514] p-6 rounded-xl">
+            <p>The exam has two parts:</p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start text-[14px] font-bold text-[#8A38F5] mr-2">1.</span>
+              <span>Ask our office for the payment details.</span>
+            </p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start text-[14px] font-bold text-[#8A38F5] mr-2">2.</span>
+              <span>Pay by bank transfer. Cash and cheques are not accepted.</span>
+            </p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start text-[14px] font-bold text-[#8A38F5] mr-2">3.</span>
+              <span>Write your full name on the transfer.</span>
+            </p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start text-[14px] font-bold text-[#8A38F5] mr-2">4.</span>
+              <span>Send us the receipt with your application.</span>
+            </p>
+          </div>
+
+          <br />
+
+          <p><strong>Stay safe:</strong> use only payment details that come from our official email, ending in @reps.unideb.hu.</p>
+          <br />
+          <p>For tuition by program, read our <a href="https://southasia.edu.unideb.hu/blog/blog-details/university-of-debrecen-tuition-fees-and-total-cost-of-study-for-international-students/" class="text-blue-600 underline">tuition fee and total cost guide</a>.</p>
+          <br />
+          <h2>What Happens After You Apply</h2>
+          <br />
+
+          <!-- Step 6 -->
+          <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">Step 6</p>
+            <h3>Send us your documents</h3>
+          </div>
+          <br />
+          <p>The university schedules it, and we guide you. Do you already have a degree? You may be excused from all or part of the written exam, but you will still have an interview. Get ready with our <a href="#" class="text-blue-600 underline">entrance interview guideline</a> and <a href="#" class="text-blue-600 underline">sample papers</a>.</p>
+          <br />
+          <!-- Step 7 -->
+          <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">Step 7</p>
+            <h3>Get Your Letter Of Acceptance</h3>
+          </div>
+          <br />
+          <p>When you pass, we issue your Letter of Acceptance the very next day.</p>
+          <br />
+          <!-- Step 8 -->
+          <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">Step 8</p>
+            <h3>Pay Your Tuition</h3>
+          </div>
+          <br />
+          <p>Your letter shows what to pay: a seat reservation fee or your full tuition. Read it carefully, and ask us if anything is not clear.</p>
+          <br />
+          <!-- Step 9 -->
+          <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">Step 9</p>
+            <h3>Apply For Your Visa</h3>
+          </div>
+          <br />
+          <p>Do you need a visa for Hungary? Your visa support papers come after your tuition payment reaches the university. Then apply for a D-type student visa at the Hungarian embassy in your home country, or the closest one. The earliest appointment is 90 days before you travel. Our <a href="#" class="text-blue-600 underline">student visa guide</a> explains more.</p>
+          <br />
+          <h3>Extra Payment Rules For Some Countries</h3>
+          <br />
+          <p>Students from Pakistan, Bangladesh and some other countries may need to pay up to <strong>1.5 years of tuition</strong> before visa papers. Afghan students may need to pay 2 years. Ask us for your exact amount in writing before you send any tuition</p>
+       
+          <br />
+          <h2>University Of Debrecen Application Deadline 2027</h2>
+          <br />
+          <div class="bg-[#E57E0014] p-6 rounded-xl">
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span>
+              <span><strong>September 2027 intake:</strong> apply by 15 May 2027.</span>
+            </p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span>
+              <span><strong>February 2027 intake:</strong> the deadline was 1 November 2026, so it has passed.</span>
+            </p>
+          </div>
+          <br />
+          <p>Do not wait for May. You also need time for your interview, your payment and your visa.</p>
+          <br />
+          <h3>Applying For The Stipendium Hungaricum Scholarship?</h3>
+          <br />
+          <p>The scholarship has its own online system, and its dates are usually earlier. If you only want to study with the scholarship, you apply there. Ask us how it works.</p>
+          <br />
+          <h3>Mistakes To Avoid</h3>
+          <br />
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span>
+              <span>Sending an incomplete application.</span>
+            </p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span>
+              <span>Sending a certificate without an English translation.</span>
+            </p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span>
+              <span>Forgetting your fee receipt.</span>
+            </p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span>
+              <span>Typing a name that does not match your passport.</span>
+            </p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span>
+              <span>Paying before you know that you qualify.</span>
+            </p>
+            <br />
+            <p class="flex items-start">
+              <span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span>
+              <span>Checking the study gap rule too late.</span>
+            </p>
+          </div>
+          <br />
+          <h2>Apply With Our South Asia Regional Office</h2>
+          <br />
+          <p>Do you want to start today? Send us your latest transcript, your country and your program. Our team helps students from Bangladesh, India, Nepal, Sri Lanka, Bhutan, the Maldives and the Gulf countries.</p>
+          <br />
+                    
+          <div class="bg-[#F3F8FF] p-6 rounded-xl space-y-4">
+          <br />
+
+          <!-- Mobile -->
+          <div class="flex items-center gap-2">
+            <div class="bg-[#F3F8FF] p-2 rounded-md">
+              <img src="/new-blog-articles/common/phone-icon-blue.png" class="h-6 w-6 object-cover" />
+            </div>
+            <p><strong>Mobile:</strong> +971 50 844 8117</p>
+          </div>
+
+          <!-- Email -->
+          <div class="flex items-center gap-2">
+            <div class="bg-[#F3F8FF] p-2 rounded-md">
+              <img src="/new-blog-articles/common/mail-icon-blue.png" class="h-6 w-6 object-cover" />
+            </div>
+            <p><strong>Email:</strong> southasia@reps.unideb.hu</p>
+          </div>
+
+          <!-- Address -->
+          <div class="flex items-center gap-2">
+            <div class="bg-[#F3F8FF] p-2 rounded-md">
+              <img src="/new-blog-articles/common/location-icon-blue.png" alt="Address" class="h-6 w-6 object-cover" />
+            </div>
+            <p><strong>Address:</strong> Office No. 1407, 14th Floor, Jumeirah Business Center 2, Cluster V, Jumeirah Lake Towers, Dubai, UAE</p>
+          </div>
+
+          <!-- Online -->
+          <div class="flex items-center gap-2">
+            <div class="bg-[#F3F8FF] p-2 rounded-md">
+              <img src="/new-blog-articles/common/online-icon-blue.png" alt="Online" class="h-6 w-6 object-cover" />
+            </div>
+            <p><strong>Online:</strong> <a href="/new-blog-articles/common/online-icon.png" class="text-blue-600 underline">Contact us</a> or <a href="#" class="text-blue-600 underline">download the application form</a></p>
+          </div>
+          <br />
+
+        </div>
+        <br />
+        <br />
+       
+       
+          `
+
+  },
+  {
+    id: 114,
+    title: "",
+    blogTitle:
+      "Master's Programs at the University of Debrecen: Fees, Requirements and Deadlines",
+    slug: "masters's-programs-at-university-of-debrecen-fees-requirements-and-deadlines",
+    author: "Ahsan Naseem",
+    authorpic: "/A.png",
+    date: "December 11, 2026",
+    readTime: "15 min read",
+    image:
+      "/new-blog-articles/masters's-programs-at-university-of-debrecen-fees-requirements-and-deadlines/university-of-debrecen-master's-programs-&-fees-cover-page-image.jpg",
+    innerimage:
+      "/new-blog-articles/masters's-programs-at-university-of-debrecen-fees-requirements-and-deadlines/university-of-debrecen-master's-programs-&-fees-detail-page-image.jpg",
+    comments: 4,
+    SEOdesc:
+      "",
+    SEOkeywords: "",
+    tags: [],
+    robots: "index, follow",
+    idNavigator: [
+      {
+        id: "1",
+        label: "University of Debrecen Master's Programs and Fees",
+        subheadings: [],
+      },
+      {
+        id: "2",
+        label: "Master's Admission Requirements",
+        subheadings: [],
+      },
+      {
+        id: "3",
+        label: "Application Deadlines",
+        subheadings: [],
+      },
+      {
+        id: "4",
+        label: "How to Apply",
+        subheadings: [],
+      },
+     
+      {
+        id: "5",
+        label: "Stipendium Hungaricum Scholarship for Master's Students",
+        subheadings: [],
+      },
+      {
+        id: "6",
+        label: "Ready to Choose Your Master's?",
+        subheadings: [],
+      },
+      {
+        id: "FAQ",
+        label: "University of Debrecen Master's FAQs",
+        subheadings: [],
+      },
+
+    ],
+    faqs: [
+      {
+        question: "Which master's programs does the University of Debrecen offer?",
+        answer:
+          "You can choose from 40 programs in IT, engineering, agriculture, business, law, science, health, humanities and music. Most take two years.",
+      },
+      {
+        question: "How much are the University of Debrecen master's tuition fees?",
+        answer: "Most programs cost 7,000 to 8,500 USD per year. The full range is 5,500 to 10,000 USD.",
+      },
+      {
+        question: "What is the University of Debrecen master's application deadline?",
+        answer: "For September 2027, apply by 15 May 2027. The February 2027 deadline has passed.",
+      },
+      {
+        question: "How much is the application fee?",
+        answer: "The application fee is 150 USD. It is non-refundable.",
+      },
+      {
+        question: "What are the master's admission requirements?",
+        answer: "You need a related bachelor's degree, transcripts, a CV and proof of English. You also need your passport, a medical certificate and the fee receipt.",
+      },
+      {
+        question: "Can I study a master's in Debrecen without IELTS?",
+        answer: "It is possible if your earlier studies were in English. Many program pages also accept an oral exam.",
+      },
+      {
+        question: "What study gap is accepted for a master's?",
+        answer: "It is 4 years for students from Pakistan and Bangladesh. For most other non-medical applicants, it is 6 years.",
+      },
+      {
+        question: "How long is a master's degree in Hungary at Debrecen?",
+        answer: "Most take four semesters, which is two years. The LLM and the English teaching Master's take two semesters.",
+      },
+      {
+        question: "Does the University of Debrecen have a February intake?",
+        answer: "Yes, 23 of the 40 programs start in both September and February. The other 17 start only in September.",
+      },
+      {
+        question: "Is there a University of Debrecen scholarship for master's students?",
+        answer: "Stipendium Hungaricum is the main government scholarship option. Check that your program and country are eligible.",
+      },
+      {
+        question: "How much is the MSc Data Science fee?",
+        answer: "Data Science costs 7,500 USD per year. The program takes four semesters.",
+      },
+      {
+        question: "Do I need an interview for a master's?",
+        answer: "Expect an interview before registration. Your degree may excuse you from a written exam.",
+      },
+    ],
+
+    content: `
+        <div id="">
+          <p><strong>Are you planning to do your master's in Hungary? Do you want to know what it costs and when to apply?</strong></p>
+          <br />
+
+          <p>Most University of Debrecen master's programs cost between 7,000 and 8,500 USD per year. Some cost less, and Classical Musical Performance costs 10,000 USD. For September 2027, you need to apply by <strong>15 May 2027.</strong> </p>
+          <br />
+
+          <p>
+            In this guide, you will find 40 Master's programs with their fees, start months, and the degree you need. You will also see the deadlines and steps to apply.</p>
+          <br />
+        </div>
+
+        <h2 id="1">University Of Debrecen Master's Programs And Fees</h2>
+        <br />
+
+        <p>The fees below are for students admitted in 2026/27, from the <a href="https://edu.unideb.hu/p/tuition-fee-application-entrance-fee" target="_blank"  class="text-hyperlink">university's official fee page</a>.Start months and entry degrees come from our <a href="https://southasia.edu.unideb.hu/graduate-program/" target="_blank"  class="text-hyperlink">graduate program page</a> and the<a href="https://edu.unideb.hu/p/master-programs" target="_blank"  class="text-hyperlink">university's program pages</a>. Fees for 2027/28 may change.
+        </p>
+        <br />
+
+        <p>
+          Three programs show two different fees on the university website. We give both, so ask which one applies before you pay.</p>
+        <br />
+
+        <h3>IT Master's programs</h3>
+        <br />
+
+        <p>These take 4 semesters.</p>
+        <br />
+
+        <div class="w-full overflow-x-auto">
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Master's program</th>
+                <th>Fee per year (USD)</th>
+                <th>2026/27 cycle</th>
+                <th>Bachelor's you need</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Computer Science</td>
+                <td>7,500</td>
+                <td>Sep, Feb</td>
+                <td>A related IT degree</td>
+              </tr>
+
+              <tr>
+                <td>Computer Science Engineering</td>
+                <td>7,500</td>
+                <td>Sep, Feb</td>
+                <td>A related IT degree</td>
+              </tr>
+
+              <tr>
+                <td>Data Science</td>
+                <td>7,500</td>
+                <td>Sep, Feb</td>
+                <td>A related IT degree</td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="https://southasia.edu.unideb.hu/blog/blog-details/Master-of-Business-Informatics-at-the-University-of-Debrecen/" target="_blank"  class="text-hyperlink">Business Informatics</a>
+                </td>
+                <td>7,500</td>
+                <td>Sep, Feb</td>
+                <td>A related IT degree</td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="https://edu.unideb.hu/p/artificial-intelligence-msc" target="_blank"  class="text-hyperlink">Artificial Intelligence</a>
+                </td>
+                <td>7,500</td>
+                <td>Sep</td>
+                <td>
+                  Computer Science, Computer Engineering or Business Informatics.
+                  Others need 50 credits in maths and computing.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <br />
+
+        <h3>Business and law</h3>
+        <br />
+
+        <div class="w-full overflow-x-auto">
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Master's program</th>
+                <th>Fee per year (USD)</th>
+                <th>2026/27 cycle</th>
+                <th>Bachelor's you need</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>International Economy and Business (4 semesters)</td>
+                <td>7,500 or 8,000</td>
+                <td>Sep, Feb</td>
+                <td>Economics, business or management</td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="https://southasia.edu.unideb.hu/blog/blog-details/Study-LLM-Abroad-without-Breaking-the-Bank-A-Step-by-Step-Guide/" target="_blank"  class="text-hyperlink">
+                    European and International Business Law, LLM (2 semesters)
+                  </a>
+                </td>
+                <td>7,500 or 8,000</td>
+                <td>Sep, Feb</td>
+                <td>Law</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <br />
+
+<h3>Engineering Master's programs</h3>
+<br />
+
+<p>These take 4 semesters.</p>
+<br />
+
+<div class="w-full overflow-x-auto">
+  <table class="w-full overflow-x-auto timeline-table">
+    <thead>
+      <tr>
+        <th>Master's program</th>
+        <th>Fee per year (USD)</th>
+        <th>2026/27 cycle</th>
+        <th>Bachelor's you need</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Chemical Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>
+          Chemical or biochemical engineering. Some related degrees also count
+        </td>
+      </tr>
+
+      <tr>
+        <td>Electrical Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>Electrical or a related field</td>
+      </tr>
+
+      <tr>
+        <td>Engineering Management</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>Engineering, computer science, economics or agriculture</td>
+      </tr>
+
+      <tr>
+        <td>Environmental Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>
+          Environmental engineering or a chemistry-related field
+        </td>
+      </tr>
+
+      <tr>
+        <td>Mechanical Engineering (Production)</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>Mechanical engineering or a related field</td>
+      </tr>
+
+      <tr>
+        <td>Mechatronical Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>Mechatronics or a related field</td>
+      </tr>
+
+      <tr>
+        <td>Sports Engineering</td>
+        <td>8,000</td>
+        <td>Sep</td>
+        <td>A Bachelor's or higher. Ask us if your subject fits</td>
+      </tr>
+
+      <tr>
+        <td>Urban Systems Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>
+          Architecture, civil engineering or landscape engineering.
+          Some others count
+        </td>
+      </tr>
+
+      <tr>
+        <td>Vehicle Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>Vehicle engineering or a related field</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<br />
+
+<h3>Agriculture Master's programs</h3>
+<br />
+
+<p>These take 4 semesters. Our <a href="https://southasia.edu.unideb.hu/blog/blog-details/Best-Agriculture-Masters-Programs-for-2026-27/" target="_blank" class="text-hyperlink">agriculture Master's guide</a> tells you more.</p>
+<br />
+
+<div class="w-full overflow-x-auto">
+  <table class="w-full overflow-x-auto timeline-table">
+    <thead>
+      <tr>
+        <th>Master's program</th>
+        <th>Fee per year (USD)</th>
+        <th>2026/27 cycle</th>
+        <th>Bachelor's you need</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Agricultural Environmental Management Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>Environmental science</td>
+      </tr>
+
+      <tr>
+        <td>Agricultural Water Management Engineering</td>
+        <td>8,000</td>
+        <td>Sep</td>
+        <td>
+          Environmental science, agriculture, horticulture, crop production or rural development
+        </td>
+      </tr>
+
+      <tr>
+        <td>Animal Husbandry Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>Biological or animal science</td>
+      </tr>
+
+      <tr>
+        <td>Crop Production Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>A BSc degree. Ask us if your subject fits</td>
+      </tr>
+
+      <tr>
+        <td>Food Safety and Quality Engineering</td>
+        <td>8,000</td>
+        <td>Sep, Feb</td>
+        <td>Food or chemical engineering, biology or agronomy</td>
+      </tr>
+
+      <tr>
+        <td>Plant Protection</td>
+        <td>8,000</td>
+        <td>Sep</td>
+        <td>A BSc in a related science field</td>
+      </tr>
+
+      <tr>
+        <td>Rural Development Engineering</td>
+        <td>7,500</td>
+        <td>Sep</td>
+        <td>Ask us</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<br />
+<h3>Science Master's programs</h3>
+<br />
+
+<p>These take 4 semesters.</p>
+<br />
+
+<div class="w-full overflow-x-auto">
+  <table class="w-full overflow-x-auto timeline-table">
+    <thead>
+      <tr>
+        <th>Master's program</th>
+        <th>Fee per year (USD)</th>
+        <th>2026/27 cycle</th>
+        <th>Bachelor's you need</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Applied Mathematics</td>
+        <td>7,500</td>
+        <td>Sep, Feb</td>
+        <td>Mathematics or IT</td>
+      </tr>
+
+      <tr>
+        <td>Biology</td>
+        <td>7,500</td>
+        <td>Sep</td>
+        <td>Biology, life sciences or a related field</td>
+      </tr>
+
+      <tr>
+        <td>Chemistry</td>
+        <td>7,500</td>
+        <td>Sep, Feb</td>
+        <td>Chemistry or chemical engineering</td>
+      </tr>
+
+      <tr>
+        <td>Environmental Sciences</td>
+        <td>7,500</td>
+        <td>Sep</td>
+        <td>Biology, environmental science or a related field</td>
+      </tr>
+
+      <tr>
+        <td>Geography</td>
+        <td>7,500</td>
+        <td>Sep, Feb</td>
+        <td>Earth sciences or a related field</td>
+      </tr>
+
+      <tr>
+        <td><a href="https://southasia.edu.unideb.hu/blog/blog-details/Study-Masters-in-Geoinformatics-Abroad-Your-Gateway-to-a-Thriving-Global-Career/" target="_blank"  class="text-hyperlink">Geoinformatics</a></td>
+        <td>7,500</td>
+        <td>Sep, Feb</td>
+        <td>A related degree</td>
+      </tr>
+
+      <tr>
+        <td>Hydrobiology and Water Quality Management</td>
+        <td>7,500</td>
+        <td>Sep</td>
+        <td>A related degree</td>
+      </tr>
+
+      <tr>
+        <td>Molecular Biology</td>
+        <td>8,500</td>
+        <td>Sep</td>
+        <td>
+          Biology, chemistry, environment, bioengineering, agriculture or health fields
+        </td>
+      </tr>
+
+      <tr>
+        <td>Physics</td>
+        <td>7,500</td>
+        <td>Sep</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<br />
+<h3>Health and social work</h3>
+<br />
+
+<p>These start in September. Our <a href="https://southasia.edu.unideb.hu/blog/blog-details/Masters-in-Health-Care-Hungary-Top-Programs-Benefits/" target="_blank"  class="text-hyperlink">health care Master's guide</a> tells you more.</p>
+<br />
+
+<div class="w-full overflow-x-auto">
+  <table class="w-full overflow-x-auto timeline-table">
+    <thead>
+      <tr>
+        <th>Master's program</th>
+        <th>Fee per year (USD)</th>
+        <th>2026/27 cycle</th>
+        <th>Bachelor's you need</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Public Health (3 or 4 semesters)</td>
+        <td>8,000</td>
+        <td>Sep</td>
+        <td>A related BSc degree</td>
+      </tr>
+
+      <tr>
+        <td>Pharmaceutical Research and Development Manager (4 semesters)</td>
+        <td>6,000</td>
+        <td>Sep</td>
+        <td>
+          Pharmacy, medicine, chemistry, physics, food engineering or some health fields
+        </td>
+      </tr>
+
+      <tr>
+        <td>Social Work in Health Care (4 semesters)</td>
+        <td>5,500</td>
+        <td>Sep</td>
+        <td>A related BSc degree</td>
+      </tr>
+
+      <tr>
+        <td>Social Work and Social Economics (4 semesters)</td>
+        <td>5,500</td>
+        <td>Sep</td>
+        <td>A related BA or BSc degree</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<br />
+<h3>Arts and humanities</h3>
+<br />
+
+<div class="w-full overflow-x-auto">
+  <table class="w-full overflow-x-auto timeline-table">
+    <thead>
+      <tr>
+        <th>Master's program</th>
+        <th>Fee per year (USD)</th>
+        <th>2026/27 cycle</th>
+        <th>Bachelor's you need</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>American Studies (4 semesters)</td>
+        <td>7,000</td>
+        <td>Sep</td>
+        <td>
+          English and American Studies. Others may need extra credits
+        </td>
+      </tr>
+
+      <tr>
+        <td>English Studies (4 semesters)</td>
+        <td>7,000</td>
+        <td>Sep</td>
+        <td>At least 38 credits in English studies</td>
+      </tr>
+
+      <tr>
+        <td>Instruction of English as a Foreign Language (2 semesters)</td>
+        <td>5,500 or 7,000</td>
+        <td>Sep</td>
+        <td>
+          Humanities and teacher education, or 50 credits in these fields
+        </td>
+      </tr>
+
+      <tr>
+        <td>Classical Musical Performance (4 semesters)</td>
+        <td>10,000</td>
+        <td>Sep</td>
+        <td>
+          A BA in your instrument or voice, plus an entrance exam
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+      <br />
+      <h3>Postgraduate diplomas (not Master's degrees)</h3>
+      <br />
+      <div class="bg-[#22C55E14] p-6 rounded-xl">
+          <p>These are one-year courses for people who already have a degree.</p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span><strong>Lean Engineer:</strong> 7,500 USD, starts in September and February.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span><strong>Artificial Intelligence:</strong> 8,000 USD per semester, so 16,000 USD in total. Starts in September and February.</span></p>
+          <br />
+              <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span><strong>Lean Manager and Strategic Engineering and Sustainability Leadership:</strong> 7,500 USD each.</span></p>
+      </div>
+      <br />
+      <p><strong>Missing some subjects from your bachelor's?</strong> Non-medical master's programs, except the LLM, offer a Pre-Master semester or year. It helps you cover the missing credits first.</p>
+
+      <br />
+      <h3 id="2">Master's Admission Requirements</h3>
+      <p>First, you need a bachelor's degree that matches your master's program. The tables above show which one fits. Then, collect these documents:</p>
+      <br />
+      <div class="bg-[#F3F8FF] p-6 rounded-xl">
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Completed online application form</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Bachelor's degree</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Transcript and course descriptions from your bachelor's</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Detailed CV</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Passport or other proof of citizenship</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Medical certificate, using the university's template</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span>English language certificate<span></span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Receipt for the 150 USD application fee</span></p>
+      </div>
+      <br />
+      <p>Still in your final year? Send your recent transcripts and your expected graduation date. Send your degree as soon as you get it.</p>
+      <br />
+      <h3>English requirement</h3>
+      <br />
+      <p>You need at least a B2-level certificate from a proctored exam. This means someone watches you while you take the test.</p>
+      <br />
+      <p>You may not need a test if English is your first language. The same applies if your earlier studies were in English. In that case, send a medium of instruction certificate.</p>
+      <br />
+      <h3>Our graduate program page also lists these test scores:</h3>
+      <br />
+  <div class="w-full overflow-x-auto">
+  <table class="w-full overflow-x-auto timeline-table">
+    <thead>
+      <tr>
+        <th>Programme</th>
+        <th>Score Asked</th>
+       
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Most programs</td>
+        <td>IELTS 6.0, TOEFL 547 (paper test) or an oral exam</td>
+       
+      </tr>
+
+      <tr>
+        <td>Crop Production Engineering</td>
+        <td>IELTS 5.5, TOEFL 513 or an oral exam</td>
+       
+      </tr>
+
+      <tr>
+        <td>English Studies, American Studies, Instruction of English as a Foreign Language</td>
+        <td>IELTS 7.0 or TOEFL 587</td>
+      
+      </tr>
+
+      <tr>
+        <td>Health and social work</td>
+        <td>B2 level, checked at your interview</td>
+       
+      </tr>
+    </tbody>
+  </table>
+  
+</div>
+<br />
+  
+<h3>Study gap limit</h3>
+
+<br />
+<p>Please check this before you apply.</p>
+
+    <div class="w-full overflow-x-auto">
+      <table class="w-full overflow-x-auto timeline-table">
+    <thead>
+      <tr>
+        <th>Your citizenship</th>
+        <th>Longest study gap for a master's</th>
+       
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Pakistan, Bangladesh, Afghanistan, Syria, Burma (Myanmar) or Yemen</td>
+        <td>4 years</td>
+       
+      </tr>
+
+      <tr>
+        <td>Other countries (non-medical programs)</td>
+        <td>6 years</td>
+       
+      </tr>
+
+    </tbody>
+  </table>
+</div>
+
+
+    <h3>Entrance exam and interview</h3>
+    <p>Because you already have a degree, the university may excuse you from all or part of the exam. For non-medical programs, you will still have an interview. Our <a href="https://southasia.edu.unideb.hu/entrance-interview/" target="_blank"  class="text-hyperlink">interview preparation guideline</a> can help you get ready.
+    <br />
+    <p>You can read the full rules on the <a href="https://edu.unideb.hu/p/application-procedure" target="_blank" rel="noopener noreferrer" class="text-hyperlink" >university's application page.</a></p>
+    <br />
+    <br />
+    <h3 id="3">Application Deadlines</h3>
+    <br />
+    <div class="w-full overflow-x-auto">
+      <table class="w-full overflow-x-auto timeline-table">
+    <thead>
+      <tr>
+        <th>Intake</th>
+        <th>Last Date To Apply</th>
+        <th>Status</th>
+       
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>September 2027</td>
+        <td>15 May 2027</td>
+        <td>Open</td>
+       
+      </tr>
+
+      <tr>
+        <td>February 2027</td>
+        <td>1 November 2026</td>
+        <td>Closed</td>
+       
+      </tr>
+
+    </tbody>
+  </table>
+</div>
+<br />
+    <p>Do not wait until May. You also need time for your interview, fee payment, and visa.</p>
+    <br />
+    <h3 id="4">How to Apply</h3>
+    <br />
+    <div class="w-full overflow-x-auto">
+      <table class="w-full overflow-x-auto timeline-table">
+    <thead>
+      <tr>
+        <th>Cost</th>
+        <th>Amount(USD)</th>
+       
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Application fee, paid once</td>
+        <td>150</td>
+       
+      </tr>
+
+      <tr>
+        <td>Entrance fee, paid once</td>
+        <td>350</td>
+       
+      </tr>
+      <tr>
+        <td>Tuition per year</td>
+        <td>5,500 to 10,000</td>
+       
+      </tr>
+
+    </tbody>
+  </table>
+</div>
+<br />
+
+   <p>For example, a two-year Data Science master's costs 15,000 USD in tuition. With both fees, that is 15,500 USD, if the yearly fee stays the same.</p>
+   <br />
+   <p>Your tuition includes health insurance, a medical check-up and a student card. It does not include rent, food or travel.</p>
+   <br />
+  <p>The application fee is non-refundable. The entrance fee is refunded only if you cancel your exam registration at least one week before the exam.</p>
+  <br />
+</p><strong>Students from Pakistan, Bangladesh and some other countries:</strong> you may need to pay more before you get your visa support documents. The university's <a href="https://edu.unideb.hu/p/visa-and-residence-permit" target="_blank" class="text-hyperlink">visa page</a> says 1.5 years of tuition for programs under 10,000 USD per year. Its <a href="https://edu.unideb.hu/p/visa-and-residence-permit" target="_blank" class="text-hyperlink">fee page</a> says one year plus a general deposit for Bangladeshi students. Ask for your exact amount in writing.</p>
+ <br /> 
+<h3 id="5">Stipendium Hungaricum Scholarship for Master's Students</h3>
+    <br />
+    <p>This is a Hungarian government scholarship. If you only want to study with the scholarship, do not use the university's application form. Apply through the <a href="https://apply.stipendiumhungaricum.hu" target="_blank" class="text-hyperlink">Stipendium Hungaricum system</a> instead.</p>
+    <br />
+<p>Your home country must also nominate you. Last year's call closed on 15 January 2026, so check the <a href="https://stipendiumhungaricum.hu/apply/" target="_blank" class="text-hyperlink">official site </a>for the new date now.</p>
+ <br />
+<h3 id="6">Ready to Choose Your Master's?</h3>
+<br />
+ <p>Tell us your bachelor's subject and your country. Our South Asia team can help you check which programs fit you.<a href="https://southasia.edu.unideb.hu/contact/" target="_blank" class="text-hyperlink">Contact US</a>  or <a href="https://southasia.edu.unideb.hu/representative/" target="_blank" class="text-hyperlink">find a representative.</a></p>
+ <br />
+        `
+  },
+  {
+    id: 113,
+    title: "",
+    blogTitle:
+      "University of Debrecen Entrance Interview: Questions and How to Prepare",
+    slug: "university-of-debrecen-entrance-interview-questions-and-how-to-prepare",
+    author: "Ahsan Naseem",
+    authorpic: "/A.png",
+    date: "December 11, 2026",
+    readTime: "15 min read",
+    image:
+      "/new-blog-articles/university-of-debrecen-entrance-interview/university-of-debrecen-entrance-interview-guide-cover-image.jpg",
+    innerimage:
+      "/new-blog-articles/university-of-debrecen-entrance-interview/university-of-debrecen-entrance-interview-guide-detail-page-image.jpg",
+    comments: 4,
+    SEOdesc:
+      "",
+    SEOkeywords: "",
+    tags: [],
+    robots: "index, follow",
+    idNavigator: [
+      {
+        id: "1",
+        label: "Who Needs an Entrance Interview or Exam?",
+        subheadings: [],
+      },
+      {
+        id: "2",
+        label: "Common Debrecen Entrance Interview Questions",
+        subheadings: [],
+      },
+      {
+        id: "3",
+        label: "How to Prepare for Your Interview",
+        subheadings: [],
+      },
+      {
+        id: "4",
+        label: "Fees and Results",
+        subheadings: [],
+      },
+      {
+        id: "5",
+        label: "Applying for Stipendium Hungaricum?",
+        subheadings: [],
+      },
+      {
+        id: "6",
+        label: "Need Help Before Your Interview?",
+        subheadings: [],
+      },
+      {
+        id: "7",
+        label: "University of Debrecen Entrance Interview FAQs",
+        subheadings: [],
+      },
+
+    ],
+    faqs: [
+      {
+        question:
+          "What questions are asked in the University of Debrecen interview?",
+        answer:
+          "Expect questions about your studies, programme choice, career goals, Debrecen and Hungary. Medical and master's applicants may also get subject questions.",
+      },
+      {
+        question: "Who needs to take the University of Debrecen entrance exam?",
+        answer:
+          "Medicine, Dentistry, Pharmacy, and Basic Medicine Course applicants must take it. Other programmes have their own exam or interview rules."
+      },
+      {
+        question: "When does the application period open for September 2027?",
+        answer:
+          "The application window for September 2027 opens ahead of the deadline. Contact us and we will tell you as soon as you can apply.",
+      },
+      {
+        question: "Is the University of Debrecen entrance exam hard?",
+        answer:
+          "Good revision and practice make it much easier. For medical courses, you must also explain your answers in an oral exam.",
+      },
+      {
+        question:
+          "Which subjects are in the Debrecen medicine entrance exam?",
+        answer:
+          "Use the university's sample tests and our sample papers for practice. Your real exam questions may be different.",
+      },
+      {
+        question:
+          "Where can I find sample tests and past papers?",
+        answer:
+          "You can start with the Basic Medicine Course (for medical programmes) or the International Foundation Year (for other programmes), then move on to your degree.",
+      },
+      {
+        question:
+          "How much does it cost to study at the University of Debrecen in 2027?",
+        answer:
+          "Use the university's sample tests and our sample papers for practice. Your real exam questions may be different.",
+      },
+      {
+        question:
+          "Can I take the Debrecen entrance exam online?",
+        answer:
+          "Yes, if you cannot travel to Hungary or an exam centre. The online exam usually takes place on Zoom or Skype.",
+      },
+      {
+        question:
+          "How much is the University of Debrecen entrance exam fee?",
+        answer:
+          "Medicine applicants pay a 350 USD entrance fee, plus the 150 USD application fee. Both fees are non-refundable.",
+      },
+      {
+        question:
+          "When will I get my entrance exam result?",
+        answer:
+          "You may hear right after your oral exam. In some cases, it takes one or two days.",
+      },
+      {
+        question:
+          "Is the Debrecen entrance interview in English?",
+        answer:
+          "Yes, the interview is in English. The committee also checks how well you communicate.",
+      },
+      {
+        question:
+          "Can the SAT replace the entrance exam?",
+        answer:
+          "No, an SAT score does not replace the entrance exam. It does not replace the interview either.",
+      },
+      {
+        question:
+          "How do I get my interview date?",
+        answer:
+          "The university arranges the date by email. It writes to you or your representative.",
+      },
+      {
+        question:
+          "Do Stipendium Hungaricum applicants have an entrance exam?",
+        answer:
+          "The university contacts you about exam dates after your country nominates you and your documents are checked. The public exam calendar does not apply to you.",
+      },
+    ],
+
+    content: `
+        <div id="">
+          <p><strong>Do you have a University of Debrecen entrance interview coming up? Are you wondering what they will ask you?</strong></p>
+          <br />
+          <p>The good news is that you can prepare for most of it. The committee wants to know why you chose your programme, what you studied before, and how well you speak English. For some courses, they also ask subject questions.</p>
+          <br />
+          <p>In this guide, you will find common questions, simple example answers and tips for the day.</p>
+          <br />
+        </div>
+
+        <h2 id="1">Who Needs an Entrance Interview or Exam?</h2>
+        <br />
+        <p>It depends on your programme. First, find yours in the table below.</p>
+        <br />
+                
+        <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+            <tr>
+                <th>Programme</th>
+                <th>What you need to do</th>
+            </tr>
+            </thead>
+            <tbody>
+           
+
+           <tr>
+              <td>Medicine, Dentistry, Pharmacy, Basic Medicine Course</td>
+              <td>Written exam and oral exam</td>
+          </tr>
+
+          <tr>
+              <td>BSc Nursing</td>
+              <td>Written Biology test and interview</td>
+          </tr>
+
+          <tr>
+              <td>BSc Physiotherapy, BSc Public Health</td>
+              <td>interview</td>
+          </tr>
+
+          <tr>
+              <td>MSc Public Health, MSc Molecular Biology, MSc Social Work in Health Care, MA Social Work and Social Economy, MSc Pharmaceutical Research and Development Manager</td>
+              <td>Interview</td>
+          </tr>
+
+
+          <tr>
+              <td>Non-medical programmes</td>
+              <td>Usually an exam in English and your subjects, with an oral part</td>
+          </tr>
+            </tbody>
+        </table>
+        <br />
+        <h3>Do you already have a bachelor's or master's degree?</h3>
+        <br />
+        <p>For non-medical programmes, the university may excuse you from all or part of the exam. You will still have an interview before you register.</p>
+        <br />
+        <p>You can check the latest rules on the university's <a href="https://edu.unideb.hu/page.php?id=51" target="_blank" class="text-hyperlink">Entrance Examination and Interview page.</a></p>
+        <br />
+
+
+        <h2>How the medical entrance exam works</h2>
+        <br />
+        <div class="bg-[#22C55E14] p-6 rounded-xl"> 
+            <p><strong>The exam has two parts:</strong></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#22C55E] mr-2">1.</span><span><strong>Written test:</strong> Biology, plus Chemistry or Physics. You choose the second subject. Each paper takes 45 to 50 minutes. University pages show both times, so check your exam email.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#22C55E] mr-2">2.</span><span><strong>Oral exam: </strong>The committee asks you about Biology and your second subject.</span></p>
+        </div>
+        <br />
+        <div class="bg-[#F3F8FF] p-6 rounded-xl">
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span><strong>After the exam, you may get one of these results:</strong></span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>A place in the first year</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>A place in the Basic Medicine Course, which is a preparatory year</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>An offer for a different programme</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>A rejection</span></p>
+        </div>
+        <br />
+        <p>Our <a href="https://edu.unideb.hu/page.php?id=51" target="_blank" class="text-hyperlink">medical exam guide gives more detail.</a></p>
+        <br />
+        <h3>Can you take it online?</h3>
+        <br />
+        <p>Yes. If you cannot travel to Hungary or to an exam centre, the university <a href="https://edu.unideb.hu/faq.php" target="_blank" class="text-hyperlink" style="text-decoration: underline;">can examine you online</a> , usually on Zoom or Skype. The exam and interview are in English.</p>
+        <br />
+        <br />
+        <h2 id="2">Common Debrecen Entrance Interview Questions</h2>
+        <br />
+        <p>The questions below come from our <a href="https://southasia.edu.unideb.hu/entrance-interview/" target="_blank" class="text-hyperlink" style="text-decoration: underline;">interview preparation guideline.</a>  It is not a syllabus, so the committee may ask other questions too.</p>
+        <br />
+        <p></p>Use the example answers as a model only. Please do not memories them. Change them so they are true for you.</p>
+        <br />     
+        <div class="flex items-start sm:items-center gap-2">
+          <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">1.</p>
+          <h3>Can you tell us about your academic background?</h3>
+        </div>
+        <br />
+        <p>Start with your latest study. Then mention one or two things that link to your new programme.</p>
+        <br />
+        <p>Example: "I finished my intermediate studies in pre-medical subjects. Biology was my favourite, especially human physiology. I also helped at a local clinic for two weeks."</p>
+        <br />
+        <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">2.</p>
+            <h3>What are you doing at the moment?</h3>
+        </div>
+         <br />
+        <p>Say if you are studying or working. Next, explain why now is a good time for you to study further.</p>
+        <br />
+        <p></p>Example: "I work as a junior IT assistant. I enjoy it, but I want stronger programming skills. That is why I am applying now."</p>
+        <br />
+        <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">3.</p>
+            <h3>Why did you choose this programme?</h3>
+        </div>
+        <br />
+        <p>Name something specific, such as a course, a lab or a training option. This shows that you did your research.</p>
+        <br />
+        <p></p>Example: "I want to study Physiotherapy because I saw how it helped my grandfather walk again. I also read the course list, and sports rehabilitation interests me."</p>
+        <br />
+        <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">4.</p>
+            <h3>What will you study in this programme?</h3>
+        </div>
+        <br />
+        <p>Read the course list before your interview. Then be ready to name three or four subjects and say which one interests you most.</p>
+        <br />
+        <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">5.</p>
+            <h3>What are your career goals?</h3>
+        </div>
+         <br />
+         <p>Give a clear and realistic plan. For example, say what job you want and how this degree helps you get it.</p>
+        <br />
+         <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">6.</p>
+            <h3>Why Hungary and the University of Debrecen?</h3>
+        </div>
+        <br />
+        <p>Talk about your own reasons. These may be the programme, teaching in English, cost, or student life. Avoid saying only "It is a good university."</p>
+        <br />
+        </div>
+        <br />
+         <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">7.</p>
+            <h3>Where is the university?</h3>
+        </div>
+        <br />
+            <p>The University of Debrecen is in Debrecen, in eastern Hungary. Debrecen is the country's second-largest city."</p>
+        <br />
+         </div>
+        <br />
+         <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">8.</p>
+            <h3>Which countries border Hungary?</h3>
+            <br />
+           
+        </div>
+            <p>Hungary has seven neighbours: Austria, Slovakia, Ukraine, Romania, Serbia, Croatia and Slovenia.</p>
+            <br />
+            <p>You may also be asked why this location matters. For example, you can say that Hungary is in Central Europe and has links with many nearby countries.</p>
+        <br />
+        </div>
+        <br />
+         <div class="flex items-start sm:items-center gap-2">
+            <p class="text-[#0C5938] bg-[#22C55E14] rounded-lg p-2 font-semibold inline-block shrink-0">9.</p>
+            <h3>How did you solve this exam question?</h3>
+        </div>
+         <br />
+            <p>If you took a written exam, think back to the questions. Be ready to explain your steps, even if you were not sure of the answer."</p>
+        <br />
+        <h3>Questions for medical and science applicants</h3>
+        <p>Master's applicants may get scientific questions about their studies or work. Transfer students may get questions on subjects</p>
+        <p> shown in their transcripts. So, revise your main subjects, even if you did not sit a written exam.</p>
+        <br />
+        <br />
+        <h2 id="3">How to Prepare for Your Interview</h2>
+        <br />
+        <p>You do not need perfect English. You need clear answers. Follow these steps:</p>
+        <br />
+        <div class="bg-[#8A38F514] p-6 rounded-xl">
+          <p>The exam has two parts:</p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#8A38F5] mr-2">1.</span><span><strong>Read about your programme.</strong> Note the main subjects and what you like about them.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#8A38F5] mr-2">2.</span><span><strong>Revise your basics.</strong> Check the <a href="https://edu.unideb.hu/p/exam-topics-and-sample-tests" target="_blank" class="text-hyperlink">exam topics and sample tests</a> from the university. You can also try our <a href="https://southasia.edu.unideb.hu/sample-paper/" target="_blank" class="text-hyperlink">sample papers.</a></span></p>
+          <br />
+           <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#8A38F5] mr-2">3.</span><span><strong>Read your own application again.</strong>Your answers should match your documents and your motivation letter.</p>
+           <br />
+           <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#8A38F5] mr-2">4.</span><span><strong>Speak English every day.</strong> Ask a friend to interview you, or record yourself on your phone.</p>
+           <br />
+           <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#8A38F5] mr-2">5.</span><span><strong>Test your internet and camera.</strong> Do this a day early if your interview is online.</p>
+        </div>
+            <br />
+            <p>Medical applicants can also join the university's <a href="https://edu.unideb.hu/p/new-tutoring-seminar" target="_blank" class="text-hyperlink">online preparatory course.</a> The next one runs from 11 January to 12 February 2027 and costs 1,850 USD for three subjects. It is optional, and it does not guarantee admission.</p>
+            <br />
+            <br />  
+            <h3>On the day</h3>
+            <br />      
+          <div class="bg-[#E57E0014] p-6 rounded-xl">
+              <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#E57E00] rounded-full mt-[5px] mr-2"></span><span>Reading your answers from a paper or screen</span></p>
+              <br />
+              <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#E57E00] rounded-full mt-[5px] mr-2"></span><span>Giving very long answers that move away from the question</span></p>
+              <br />
+              <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#E57E00] rounded-full mt-[5px] mr-2"></span><span>Giving one-word answers</span></p>
+              <br />
+              <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#E57E00] rounded-full mt-[5px] mr-2"></span><span>Knowing nothing about Debrecen or your programme</span></p>
+          </div>
+          <br />
+
+                    
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+              <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Reading your answers from a paper or screen</span></p>
+              <br />
+              <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Giving very long answers that move away from the question</span></p>
+              <br />
+              <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Giving one-word answers</span></p>
+              <br />
+              <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Knowing nothing about Debrecen or your programme</span></p>
+          </div>
+          <br />
+
+
+          <h3 id="4">Fees and Results</h3>
+          <br />
+          <p>The application fee is 150 USD. For Medicine, there is also an entrance fee of 350 USD that <a href="https://edu.unideb.hu/page.php?id=51" target="_blank" class="text-hyperlink">covers the exam and interview.</a> Both fees are non-refundable. For other programmes, ask us which fee applies.</p>
+          <br />
+          <p>The result may be announced right after your oral exam. In some cases, it can take one or two days.</p>
+          <br />
+          <br />
+          <h3 id="5">Applying for Stipendium Hungaricum?</h3>
+          <br />
+          <p>The exam dates on the university's public calendar do not apply to you. The university will contact you after your country nominates you and your application passes the formal check.</p>
+          <br />
+          <h3 id="6">Need Help Before Your Interview?</h3>
+          <br />
+          <p>Our team at the South Asia Regional Office can help you check your requirements and plan your preparation. <a href="https://southasia.edu.unideb.hu/contact/" target="_blank" class="text-hyperlink">Contact us</a> or <a href="https://southasia.edu.unideb.hu/representative/" target="_blank" class="text-hyperlink">find a representative</a>near you.</p>
+          <br />
+          <p>Good luck. We hope to welcome you to Debrecen soon.</p>
+          <br />
+        
+
+        `
+  },
+  {
     id: 112,
     title: "September 2027 Intake at University of Debrecen: Full Guide",
     blogTitle:
