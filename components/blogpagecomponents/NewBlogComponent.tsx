@@ -112,8 +112,13 @@ const NewBlogComponent = ({ newBlogArticle }: Props) => {
             <p>Back</p>
           </Link>
         </div>
-        <div className="lg:flex items-start gap-10 mb-20">
-          <div className="mt-10 lg:mt-0 lg:w-[30%] p-5 bg-[#E57E0014]">
+        <div className="lg:flex items-start gap-10 mb-20 h-screen overflow-hidden">
+          <div
+            className="mt-10 lg:mt-0 lg:w-[30%] p-5 bg-[#E57E0014] max-h-full overflow-y-scroll [&::-webkit-scrollbar]:w-1
+              [&::-webkit-scrollbar-track]:bg-transparent
+              [&::-webkit-scrollbar-thumb]:bg-gray-400
+              [&::-webkit-scrollbar-thumb]:rounded-full pr-2"
+          >
             <h2 className="text-[24px] font-urbanist font-semibold">
               In this Blog
             </h2>
@@ -191,7 +196,12 @@ const NewBlogComponent = ({ newBlogArticle }: Props) => {
               })}
             </div>
           </div>
-          <div className="blog-detail-content lg:w-[70%] mt-6 lg:mt-0">
+          <div
+            className="blog-detail-content lg:w-[70%] mt-6 lg:mt-0 h-full overflow-y-auto [&::-webkit-scrollbar]:w-1
+              [&::-webkit-scrollbar-track]:bg-transparent
+              [&::-webkit-scrollbar-thumb]:bg-gray-400
+              [&::-webkit-scrollbar-thumb]:rounded-full pr-2"
+          >
             <div
               dangerouslySetInnerHTML={{
                 __html: newBlogArticle?.content || "",
