@@ -37,8 +37,8 @@ const ScholarshipDetails = ({scholarshipNames} : Props) => {
                       onClick={() => setScholarship(name)}
                         dangerouslySetInnerHTML={{
                           __html: name.replace(
-                            "- closed",
-                            `<span class="bg-[#F5B418] "> closed</span>`,
+                            "open",
+                            `<span class="bg-[#F5B418] "> open</span>`,
                           ),
                         }}
                       />
