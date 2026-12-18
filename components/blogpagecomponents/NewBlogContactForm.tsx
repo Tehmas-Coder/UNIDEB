@@ -10,8 +10,13 @@ import { Button, Form, Input, Select, Space, Tooltip } from "antd";
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
 import TextArea from "antd/es/input/TextArea";
-import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube } from "react-icons/fa";
-import { FaX } from "react-icons/fa6";
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaLinkedinIn,
+  FaYoutube,
+} from "react-icons/fa";
+import { countries } from "../common/constants";
 
 const NewBlogContactForm = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -33,6 +38,7 @@ const NewBlogContactForm = () => {
           email: values.email,
           whatsapp: values.whatsapp,
           program: values.program,
+          country: values.country,
           message: values.message,
         },
         process.env.NEXT_PUBLIC_EMAILJS_SECRET_KEY!,
@@ -128,7 +134,7 @@ const NewBlogContactForm = () => {
             >
               <FaLinkedinIn />
             </a>
-            
+
             <a
               href="https://www.instagram.com/uod_sa?igshid=OGQ5ZDc2ODk2ZA%3D%3D"
               target="_blank"
@@ -138,9 +144,6 @@ const NewBlogContactForm = () => {
             >
               <FaInstagram />
             </a>
-
-
-            
           </div>
         </div>
       </div>
@@ -220,6 +223,29 @@ const NewBlogContactForm = () => {
               options={programOfInterestOptions.map((program) => ({
                 label: program,
                 value: program,
+              }))}
+              showSearch
+            />
+          </Form.Item>
+
+          <Form.Item
+            name="country"
+            label="Country"
+            className="my-2"
+            required
+            rules={[
+              {
+                required: true,
+                message: "Country is required",
+              },
+            ]}
+          >
+            <Select
+              placeholder="Select country"
+              className="rounded-xl border bg-white"
+              options={countries.map((country) => ({
+                label: country,
+                value: country,
               }))}
               showSearch
             />
