@@ -24,7 +24,7 @@ const MapAndContact = () => {
   ];
 
   return (
-    <div className="">
+    <div className="overflow-x-hidden">
       <div className="text-center mt-24 mb-10">
         <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold  text-[#114c3a] px-2 lg:px-0">
           Get in Touch
