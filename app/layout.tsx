@@ -36,16 +36,16 @@ interface RootLayoutProps {
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="en" style={{ height: "100%" }}>
-      <head>
+      {/* <head>
         <link
           rel="stylesheet"
           href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"
           integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A=="
         />
         <link rel="icon" href="/deb-logo-png.png" sizes="any" />
-      </head>
+      </head> */}
       <body
-        style={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}
+        // style={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}
       >
         <Header />
         <main className={inter.className} style={{ flex: "1" }}>

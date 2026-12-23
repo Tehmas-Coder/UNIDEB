@@ -34,7 +34,7 @@ const Home: React.FC = () => {
   return (
     <>
       <div className="bg-white font-nunito">
-        <div className="hidden lg:block">
+        < div className="hidden lg:block">
           <TopNavBar transparent />
         </div>
 
