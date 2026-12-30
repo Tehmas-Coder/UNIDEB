@@ -40,6 +40,24 @@ export const generateMetadata = ({ params }: Props): Metadata => {
       },
     ],
     publisher: "https://www.facebook.com/UODHROSA/",
+
+    openGraph: {
+    type: "article",
+    url: `${newArticle?.openGraphURL} || ''`,
+
+    title: `${article?.title || newArticle?.title}`,
+
+    description: `${article?.SEOdesc || newArticle?.SEOdesc}`,
+
+    siteName: "University of Debrecen South Asia Regional Office",
+
+    images: [
+      {
+        url: `${newArticle?.openGraphImageURL} || ''`,
+        alt: `${newArticle?.openGraphImageAlt} || ''`,
+      },
+    ],
+  },
   };
 };
 

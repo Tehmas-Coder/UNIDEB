@@ -2589,7 +2589,7 @@ const newBlogsData = [
 
   {
     id: 115,
-    title: "",
+    title: "How to Apply to the University of Debrecen: Step-by-Step Guide",
     blogTitle:
       "How to Apply to Debrecen Step by Step, Including the Application Fee",
     slug: "how-to-apply-to-debrecen-step-step-including-the-application-fee",
@@ -2603,10 +2603,13 @@ const newBlogsData = [
       "/new-blog-articles/masters's-programs-at-university-of-debrecen-fees-requirements-and-deadlines/university-of-debrecen-master's-programs-&-fees-detail-page-image.jpg",
     comments: 4,
     SEOdesc:
-      "",
-    SEOkeywords: "",
+      "Learn how to apply to the University of Debrecen, including application steps, required documents, fees, admission requirements, and 2027 deadlines.",
+    SEOkeywords: "University of Debrecen application process, University of Debrecen application fee, University of Debrecen admission requirements, University of Debrecen application deadline 2027, University of Debrecen required documents, University of Debrecen entrance exam fee, University of Debrecen September 2027 intake, Study in Hungary, Hungary university application process, University of Debrecen online application, University of Debrecen English language requirements, University of Debrecen study gap requirements, University of Debrecen tuition fees",
     tags: [],
     robots: "index, follow",
+    openGraphURL: "https://southasia.edu.unideb.hu/blog/how-to-apply-university-of-debrecen",
+    openGraphImageURL: "https://southasia.edu.unideb.hu/How-to-Apply-University-of-Debrecen.jpeg",
+    openGraphImageAlt: "How to Apply to the University of Debrecen: Step-by-Step Guide",
     idNavigator: [
       {
         id: "1",
@@ -3074,7 +3077,7 @@ const newBlogsData = [
   },
   {
     id: 114,
-    title: "",
+    title: "University of Debrecen Master's Programs & Fees",
     blogTitle:
       "Master's Programs at the University of Debrecen: Fees, Requirements and Deadlines",
     slug: "masters's-programs-at-university-of-debrecen-fees-requirements-and-deadlines",
@@ -3088,10 +3091,13 @@ const newBlogsData = [
       "/new-blog-articles/masters's-programs-at-university-of-debrecen-fees-requirements-and-deadlines/university-of-debrecen-master's-programs-&-fees-detail-page-image.jpg",
     comments: 4,
     SEOdesc:
-      "",
-    SEOkeywords: "",
+      "Explore University of Debrecen master's programs, tuition fees, admission requirements, application deadlines, intakes, and scholarship opportunities for 2027.",
+    SEOkeywords: "University of Debrecen master's fees, University of Debrecen tuition fees, University of Debrecen admission requirements, Master's programs in Hungary, University of Debrecen application deadline, University of Debrecen September 2027 intake, University of Debrecen February intake, Master's admission in Hungary, University of Debrecen postgraduate programs, University of Debrecen MSc programs, University of Debrecen Data Science master's, University of Debrecen engineering master's, University of Debrecen agriculture master's",
     tags: [],
     robots: "index, follow",
+     openGraphURL: "https://southasia.edu.unideb.hu/blog/university-of-debrecen-masters-programs-fees",
+    openGraphImageURL: "https://southasia.edu.unideb.hu/University-of-Debrecen-Masters-Programs-Fees.jpeg",
+    openGraphImageAlt: "How to Apply to the University of Debrecen Master's Programs and Fees of Debrecen: Step-by-Step Guide",
     idNavigator: [
       {
         id: "1",
@@ -3869,7 +3875,7 @@ const newBlogsData = [
   },
   {
     id: 113,
-    title: "",
+    title: "University of Debrecen Entrance Interview Guide",
     blogTitle:
       "University of Debrecen Entrance Interview: Questions and How to Prepare",
     slug: "university-of-debrecen-entrance-interview-questions-and-how-to-prepare",
@@ -3883,10 +3889,13 @@ const newBlogsData = [
       "/new-blog-articles/university-of-debrecen-entrance-interview/university-of-debrecen-entrance-interview-guide-detail-page-image.jpg",
     comments: 4,
     SEOdesc:
-      "",
-    SEOkeywords: "",
+      "Prepare for the University of Debrecen entrance interview with common questions, sample answers, exam details, fees and practical preparation tips.",
+    SEOkeywords: "University of Debrecen entrance exam, University of Debrecen interview questions, Debrecen entrance interview questions, University of Debrecen admission requirements, University of Debrecen medical entrance exam, University of Debrecen sample papers, University of Debrecen interview preparation, Debrecen medical entrance exam, University of Debrecen exam fees, Hungary student visa",
     tags: [],
     robots: "index, follow",
+     openGraphURL: "https://southasia.edu.unideb.hu/blog/university-of-debrecen-entrance-interview",
+    openGraphImageURL: "https://southasia.edu.unideb.hu/University-of-Debrecen-Entrance-Interview-Guide.jpeg",
+    openGraphImageAlt: "University of Debrecen Entrance Interview Guide",
     idNavigator: [
       {
         id: "1",
