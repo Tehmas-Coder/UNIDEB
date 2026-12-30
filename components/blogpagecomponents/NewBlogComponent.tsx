@@ -104,16 +104,16 @@ const NewBlogComponent = ({ newBlogArticle }: Props) => {
               />
             </div>
           </div>
-          <Link
+          {/* <Link
             href="/blog"
             className="hidden absolute top-5 lg:flex items-center gap-2 text-theme_primary hover:text-[#f5b418] cursor-pointer"
           >
             <FaArrowLeft />
             <p>Back</p>
-          </Link>
+          </Link> */}
         </div>
         <div className="lg:flex items-start relative gap-10 mb-20 px-4 lg:px-32 ">
-          <div className="mt-10 lg:mt-0 lg:w-[30%] sticky top-0 p-5 bg-[#E57E0014] hidden sm:block">
+          <div className="mt-10 lg:mt-0 lg:w-[30%] sticky top-0 p-5 bg-[#E57E0014] hidden sm:block overflow-y-scroll h-screen">
             <h2 className="text-[24px] font-urbanist font-semibold">
               In this Blog
             </h2>

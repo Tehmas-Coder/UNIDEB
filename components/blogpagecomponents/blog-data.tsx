@@ -1,6 +1,2594 @@
 const newBlogsData = [
   {
-     id: 115,
+     id: 118,
+      title: "How to Plan Your Studies at the University of Debrecen 2027",
+      blogTitle:
+        "How to Plan Your Studies at the University of Debrecen in 2027: A Complete Guide for International Students" ,
+      slug: "how-to-plan-your-studies-at-the-university-of-debrecen-in-2027-a-complete-guide-for-international-students",
+      author: "Ahsan Naseem",
+      authorpic: "/A.png",
+      date: "December 11, 2026",
+      readTime: "15 min read",
+      image:
+        "/new-blog-articles/how-to-plan-your-studies-at-the-universit-a-complete-guide-for-international-students/How to Plan Your Studies at the University of Debrecen.jpg",
+      innerimage:
+        "/new-blog-articles/how-to-plan-your-studies-at-the-universit-a-complete-guide-for-international-students/how Plan Your Studies_Inner_page-image.jpg",
+      comments: 4,
+      SEOdesc:
+        "Planning to study at the University of Debrecen in 2027? Explore admission deadlines, scholarships, tuition fees, student visas and arrival preparation.",
+      SEOkeywords: "University of Debrecen 2027 intake, study in Hungary 2027, University of Debrecen admissions, Hungary scholarships 2027, University of Debrecen application deadline",
+      tags: [],
+      robots: "index, follow",
+
+      idNavigator: [
+          {
+            id: "1",
+            label: "1. Start With A Clear Academic And Career Goal",
+            subheadings: [],
+          },
+          {
+            id: "2",
+            label: "2. Explore Academic Programs At The University Of Debrecen",
+            subheadings: [],
+          },
+          {
+            id: "3",
+            label: "3. Understand The University Of Debrecen Application Deadlines For 2027",
+            subheadings: [],
+          },
+          {
+            id: "4",
+            label: "4. Check Your Admission Requirements And Prepare Your Documents",
+            subheadings: [],
+          },
+          {
+            id: "5",
+            label: "5. Prepare For English Language Requirements And Entrance Examinations",
+            subheadings: [],
+          },
+          {
+            id: "6",
+            label: "6. Explore Scholarship Opportunities For 2027",
+            subheadings: [],
+          },
+          {
+            id: "7",
+            label: "7. Create A Realistic Budget For Studying In Debrecen",
+            subheadings: [],
+          },
+          {
+            id: "8",
+            label: "8. Submit Your Application And Track Your Progress",
+            subheadings: [],
+          },
+          {
+            id: "9",
+            label: "9. Prepare Your Hungarian Student Residence Permit Application",
+            subheadings: [],
+          },
+          {
+            id: "10",
+            label: "10. Arrange Your Accommodation In Debrecen",
+            subheadings: [],
+          },
+          {
+            id: "11",
+            label: "11. Prepare For Student Life In Hungary",
+            subheadings: [],
+          },
+          {
+            id: "12",
+            label: "12. Your Month-By-Month Study Planning Roadmap For 2027",
+            subheadings: [],
+          },
+          {
+            id: "13",
+            label: "Start Planning Your Future At The University Of Debrecen",
+            subheadings: [],
+          },
+          {
+            id: "FAQ",
+            label: "Frequently Asked Questions",
+            subheadings: [],
+          },
+        ],
+        faqs: [
+          {
+            question: "When should I apply to the University of Debrecen for September 2027?",
+            answer:
+              "The main public New Year's Eve celebration takes place at Kossuth Square in the city center, near the Reformed Great Church.",
+          },
+          {
+            question: "Can I apply before receiving my final school results?",
+            answer:
+              "Yes. Final-year students may apply using their available transcripts and predicted results. Final academic qualifications must be submitted when they become available.",
+          },
+          {
+            question: "Is IELTS compulsory for the University of Debrecen?",
+            answer:
+              "Not in every case. Certain applicants may qualify for an English language certificate exemption based on their previous education or other accepted qualifications.",
+          },
+          {
+            question: "Can international students apply for scholarships in 2027?",
+            answer:
+              "Yes. Eligible applicants can explore the Stipendium Hungaricum Scholarship and other available university scholarship opportunities.",
+          },
+          {
+            question: "How much money do I need to study in Debrecen?",
+            answer:
+              "Your total budget depends on your program's tuition fees and personal expenses. The university estimates average living expenses of approximately USD 800 per month, excluding tuition fees.",
+          },
+        ],
+        content:`
+        
+        <div id="">
+          <p>Are you planning to study abroad in 2027? The beginning of a new year is a great opportunity to turn your academic goals into a clear plan.</p>
+          <br />
+          <p>Studying abroad involves more than choosing a university. You need to select the right academic program, understand admission requirements, arrange your finances, prepare documents and plan your move to a new country.</p>
+          <br />
+          <p>At the University of Debrecen, we welcome international students from around the world and offer English-taught programs across medicine, engineering, computer science, business, natural sciences and other academic fields.</p>
+          <br />
+          <p>If you are considering studying in Hungary in September 2027, this guide will help you prepare for each stage of your journey, from choosing your program to starting your first semester.</p>
+        </div>
+        <br />
+
+        <div id="1">
+          <h2>1. Start With A Clear Academic And Career Goal</h2>
+          <br />
+          <p>Before starting your university application, take some time to think about what you want to achieve.</p>
+          <br />
+          <p>Choosing a degree is an important decision that can influence your academic development, career opportunities, and plans.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <p>Start by asking yourself a few questions:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Which subjects interest me the most?</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>What career would I like to pursue after graduation?</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Which academic programs match my previous qualifications?</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>How much can I afford to spend on my education?</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Do I need a scholarship to study abroad?</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Where would I like to work after completing my degree?</span></p>
+          </div>
+
+          <br />
+          <p>For example, if you enjoy mathematics, problem-solving and technology, Computer Science or Engineering could be suitable options. If you are interested in healthcare, you might consider Medicine, Dentistry, Pharmacy, Nursing or Physiotherapy.</p>
+          <br />
+          <p>Understanding your interests and long-term goals will help you choose a program that suits your abilities and ambitions.</p>
+          <br />
+          <p>If you plan to enter a regulated profession, such as medicine or dentistry, check the professional registration and licensing requirements of the country where you intend to work.</p>
+        </div>
+        <br />
+
+        <div id="2">
+          <h2>2. Explore Academic Programs At The University Of Debrecen</h2>
+          <br />
+          <p>The University of Debrecen is one of Hungary's leading universities, with an academic heritage dating back to 1538 and an international learning environment.</p>
+          <br />
+          <p>We offer study opportunities at different academic levels, including preparatory, undergraduate, graduate and doctoral programs.</p>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Academic level</th>
+                <th>Suitable for</th>
+                <th>Typical duration</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Preparatory programs</td>
+                <td>Students requiring additional academic preparation</td>
+                <td>One or two semesters</td>
+              </tr>
+              <tr>
+                <td>Bachelor's programs</td>
+                <td>High school graduates</td>
+                <td>3–4 years</td>
+              </tr>
+              <tr>
+                <td>Master's programs</td>
+                <td>Bachelor's degree holders</td>
+                <td>1–2 years</td>
+              </tr>
+              <tr>
+                <td>Medicine</td>
+                <td>Students pursuing a medical degree</td>
+                <td>6 years</td>
+              </tr>
+              <tr>
+                <td>Dentistry and Pharmacy</td>
+                <td>Students pursuing professional healthcare degrees</td>
+                <td>5 years</td>
+              </tr>
+              <tr>
+                <td>PhD programs</td>
+                <td>Master's degree holders pursuing research</td>
+                <td>4 years</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+
+          <h3>Popular medical and health science programs</h3>
+          <br />
+
+          <div class="bg-[#F3F8FF] p-6 rounded-xl flex flex-wrap gap-y-5" >
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Medicine</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Dentistry</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Pharmacy</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Nursing</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Physiotherapy</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Public Health</span></p>
+          </div>
+          <br />
+
+          <h3>Popular non-medical programs</h3>
+          <br />
+
+          <div class="bg-[#8A38F514] p-6 rounded-xl flex flex-wrap gap-y-5">
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Computer Science</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Artificial Intelligence</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Data Science</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Mechanical Engineering</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Civil Engineering</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Electrical Engineering</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Biotechnology</span></p>
+            <br />
+            <p class="flex items-start w-1/3"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Business Administration and Management</span></p>
+          </div>
+
+          <br />
+          <p>When comparing programs, look beyond the degree title. Review the course structure, entry requirements, tuition fees, practical training opportunities and available career pathways.</p>
+          <br />
+          <p>If you do not meet the requirements for direct admission, our preparatory programs may provide an alternative academic pathway.</p>
+          <br />
+          <p>Explore our <a href="https://apply.southasia.edu.unideb.hu/" target="_blank" class="text-hyperlink">academic programs and application portal</a> to find a program that matches your interests.</p>
+        </div>
+        <br />
+
+        <div id="3">
+          <h2>3. Understand The University Of Debrecen Application Deadlines For 2027</h2>
+          <br />
+          <p>One of the most important parts of planning your studies is knowing when to apply.</p>
+          <br />
+          <p>The September intake offers the widest selection of academic programs, including Medicine, Dentistry and Pharmacy.</p>
+          <br />
+          <p>Here are the important application deadlines to consider when planning your studies in 2027.</p>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Application opportunity</th>
+                <th>Deadline</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Stipendium Hungaricum Scholarship 2027/2028</td>
+                <td>1 February 2027</td>
+              </tr>
+              <tr>
+                <td>September 2027 intake</td>
+                <td>15 May 2027</td>
+              </tr>
+              <tr>
+                <td>February 2028 intake</td>
+                <td>1 November 2027</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>The regular application deadline for the February 2027 intake was 1 November 2026 and has already passed.</p>
+          <br />
+          <p>Not all academic programs are available in February. Students interested in direct admission to Medicine, Dentistry or Pharmacy should plan for the September intake.</p>
+          <br />
+          <p>We recommend applying well before the final deadline, particularly for programs with limited availability.</p>
+          <br />
+          <p>Read our <a href="https://southasia.edu.unideb.hu/blog/blog-details/september-2027-intake-at-university-of-debrecen-a-complete-guide/" target="_blank" class="text-hyperlink">September 2027 intake guide</a> for more information about available programs and admission procedures.</p>
+        </div>
+        <br />
+
+        <div id="4">
+          <h2>4. Check Your Admission Requirements And Prepare Your Documents</h2>
+          <br />
+          <p>Admission requirements vary depending on your chosen program, academic qualifications and level of study.</p>
+          <br />
+          <p>Bachelor's applicants generally need a completed secondary school qualification, while master's applicants must hold a relevant bachelor's degree.</p>
+          <br />
+          <p>Doctoral applicants may also need a research proposal, academic recommendations and additional supporting documents.</p>
+          <br />
+
+          <h3>General application document checklist</h3>
+          <br />
+
+          <div class="bg-[#E57E0014] p-6 rounded-xl">
+            <p>Start preparing the following documents:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Valid passport or accepted proof of citizenship.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Academic certificates and diplomas.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Academic transcripts.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Curriculum vitae (CV).</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Proof of English language proficiency, where required.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Medical certificate using the university's required format.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Official translations of documents, where applicable.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Application fee payment receipt for self-funded applications.</span></p>
+          </div>
+
+          <br />
+          <p>Your chosen program may have additional requirements.</p>
+          <br />
+          <p>If you are currently completing your final year of school or university, you may be able to apply using your available academic transcripts and predicted results. You will need to provide your final qualifications once they become available.</p>
+          <br />
+          <p>The university also applies study gap requirements, which may vary according to your nationality, academic background, and selected program.</p>
+          <br />
+          <p>Review our <a href="https://edu.unideb.hu/p/application-and-admission" target="_blank" class="text-hyperlink">official application and admission requirements</a> before submitting your application.</p>
+        </div>
+        <br />
+
+        <div id="5">
+          <h2>5. Prepare For English Language Requirements And Entrance Examinations</h2>
+          <br />
+          <p>Our international academic programs are taught in English, so applicants need to demonstrate the language skills required for their studies.</p>
+          <br />
+          <p>The university generally requires proof of English proficiency at an upper-intermediate level (B2). Certain applicants may qualify for an exemption, including those who completed their previous education in English and can provide acceptable supporting documentation.</p>
+          <br />
+
+          <h3>Medical entrance examinations</h3>
+          <br />
+          <p>Applicants for Medicine, Dentistry and Pharmacy are required to complete an entrance examination that includes written and oral assessments.</p>
+          <br />
+          <p>Biology is compulsory, while applicants can choose Chemistry or Physics as their second subject.</p>
+          <br />
+
+          <h3>Non-medical entrance examinations</h3>
+          <br />
+          <p>For non-medical programs, the entrance procedure may include subject-specific examinations, English language assessments or interviews.</p>
+          <br />
+          <p>The exact requirements depend on your chosen degree and previous qualifications.</p>
+          <br />
+          <p>To prepare effectively, review the relevant syllabus, practice sample questions, revise fundamental concepts, and develop your confidence in explaining academic topics in English.</p>
+          <br />
+          <p>Our guide to <a href="https://southasia.edu.unideb.hu/blog/blog-details/university-of-debrecen-entrance-interview-questions-and-how-to-prepare/" target="_blank" class="text-hyperlink">University of Debrecen entrance interview questions and preparation</a> provides practical tips to help you prepare.</p>
+        </div>
+        <br />
+
+        <div id="6">
+          <h2>6. Explore Scholarship Opportunities For 2027</h2>
+          <br />
+          <p>If financial support is important to your study plans, start exploring scholarships as early as possible.</p>
+          <br />
+
+          <h3>Stipendium Hungaricum Scholarship</h3>
+          <br />
+          <p>The Stipendium Hungaricum Scholarship is a Hungarian government scholarship that supports eligible international students pursuing higher education in Hungary.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <p>The scholarship includes:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Full tuition fee coverage.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>A monthly stipend.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Dormitory accommodation or an accommodation contribution.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Medical insurance.</span></p>
+          </div>
+
+          <br />
+          <p>The scholarship may not cover all personal and living expenses, so additional financial planning is important.</p>
+          <br />
+          <p>The application deadline for the 2027/2028 academic year has officially been extended to <strong>1 February 2027</strong>.</p>
+          <br />
+          <p>Your country's Sending Partner may have a separate deadline and additional requirements.</p>
+          <br />
+          <p>Scholarship applicants must apply through the <a href="https://apply.stipendiumhungaricum.hu/" target="_blank" class="text-hyperlink">official Stipendium Hungaricum application portal</a>. If you are only interested in scholarship-funded studies, you do not need to submit a separate self-funded university application.</p>
+          <br />
+
+          <h3>University of Debrecen scholarships and tuition fee reductions</h3>
+          <br />
+          <p>Depending on your circumstances, academic performance and selected program, you may also be eligible for other scholarship opportunities or tuition fee reductions.</p>
+          <br />
+          <p>Some reductions become available after students complete part of their degree and meet specific academic conditions.</p>
+          <br />
+          <p>Explore our <a href="https://edu.unideb.hu/p/scholarships-and-loans" target="_blank" class="text-hyperlink">scholarships and financial support options</a> and check the eligibility requirements before applying.</p>
+        </div>
+        <br />
+        <div id="7">
+          <h2>7. Create A Realistic Budget For Studying In Debrecen</h2>
+          <br />
+          <p>Planning your finances before applying can help you and your family make informed decisions.</p>
+          <br />
+          <p>Your budget should include tuition fees, accommodation, food, transportation, study materials, travel and personal expenses.</p>
+          <br />
+
+          <h3>University of Debrecen tuition fees for 2027/2028</h3>
+          <br />
+          <p>The university has published its tuition fees for students admitted in the 2027/2028 academic year.</p>
+          <br />
+          <p>Below are examples from selected academic programs.</p>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Academic program</th>
+                <th>Annual tuition fee</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Medicine, MD</td>
+                <td>USD 19,500</td>
+              </tr>
+              <tr>
+                <td>Dentistry, DMD</td>
+                <td>USD 19,500</td>
+              </tr>
+              <tr>
+                <td>Pharmacy, PharmD</td>
+                <td>USD 8,000</td>
+              </tr>
+              <tr>
+                <td>Nursing, BSc</td>
+                <td>USD 7,500</td>
+              </tr>
+              <tr>
+                <td>Physiotherapy, BSc</td>
+                <td>USD 7,000</td>
+              </tr>
+              <tr>
+                <td>Computer Science, BSc</td>
+                <td>USD 7,000</td>
+              </tr>
+              <tr>
+                <td>Business Administration and Management, BSc</td>
+                <td>USD 7,500</td>
+              </tr>
+              <tr>
+                <td>Mechanical Engineering, BSc</td>
+                <td>USD 7,500</td>
+              </tr>
+              <tr>
+                <td>Artificial Intelligence, MSc</td>
+                <td>USD 7,500</td>
+              </tr>
+              <tr>
+                <td>Data Science, MSc</td>
+                <td>USD 7,500</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>Self-funded applicants should also budget for the application fee of USD 150 and the entrance examination fee of USD 350, where applicable.</p>
+          <br />
+          <p>Check the <a href="https://edu.unideb.hu/p/tuition-fee-application-entrance-fee" target="_blank" class="text-hyperlink">official 2027/2028 tuition fee schedule</a> for your specific program.</p>
+          <br />
+
+          <h3>Monthly living expenses in Debrecen</h3>
+          <br />
+          <p>The University of Debrecen estimates that students spend approximately USD 800 per month on living expenses, including shared private accommodation, food, local transportation and study materials.</p>
+          <br />
+          <p>For example, a self-funded Computer Science student could prepare the following first-year budget.</p>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Expense</th>
+                <th>Estimated cost</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Annual tuition fee</td>
+                <td>USD 7,000</td>
+              </tr>
+              <tr>
+                <td>Living expenses for 12 months</td>
+                <td>USD 9,600</td>
+              </tr>
+              <tr>
+                <td>Application and entrance fees</td>
+                <td>USD 500</td>
+              </tr>
+              <tr>
+                <td>Estimated total</td>
+                <td>USD 17,100</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>This example excludes international travel, visa-related expenses, housing deposits and emergency costs.</p>
+          <br />
+          <p>Our <a href="https://southasia.edu.unideb.hu/blog/blog-details/Cost-of-Living-in-Debrecen-Budgeting-Tips-for-International-Students/" target="_blank" class="text-hyperlink">cost of living in Debrecen guide</a> explains how students can manage their everyday expenses.</p>
+        </div>
+        <br />
+
+        <div id="8">
+          <h2>8. Submit Your Application And Track Your Progress</h2>
+          <br />
+          <p>Once you have selected your program, checked your eligibility and prepared your documents, you can begin your application.</p>
+          <br />
+
+          <div class="bg-[#F3F8FF] p-6 rounded-xl">
+            <p>The general self-funded admission process includes:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#1877F7] mr-2">1.</span><span>Selecting your preferred academic program.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#1877F7] mr-2">2.</span><span>Completing the application form.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#1877F7] mr-2">3.</span><span>Submitting the required supporting documents.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#1877F7] mr-2">4.</span><span>Paying the applicable application and entrance examination fees.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#1877F7] mr-2">5.</span><span>Completing the entrance examination or interview, where required.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#1877F7] mr-2">6.</span><span>Receiving the university's admission decision.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#1877F7] mr-2">7.</span><span>Meeting the conditions stated in your acceptance letter.</span></p>
+          </div>
+
+          <br />
+          <p>Keep copies of your application documents, payment receipts and university correspondence.</p>
+          <br />
+          <p>Check your email regularly, including your spam folder, so you do not miss important information from the admissions teams.</p>
+          <br />
+          <p>For detailed instructions, read our <a href="https://southasia.edu.unideb.hu/blog/blog-details/how-to-apply-to-debrecen-step-step-including-the-application-fee/" target="_blank" class="text-hyperlink">step-by-step University of Debrecen application guide</a>.</p>
+        </div>
+        <br />
+
+        <div id="9">
+          <h2>9. Prepare Your Hungarian Student Residence Permit Application</h2>
+          <br />
+          <p>After receiving your admission decision and fulfilling the university's relevant payment and admission conditions, you can begin preparing your immigration documents.</p>
+          <br />
+          <p>International students from outside the European Union generally need a residence permit for the purpose of studies. Visa-required applicants normally complete the relevant procedure before traveling to Hungary.</p>
+          <br />
+
+          <h3>Common supporting documents include:</h3>
+          <br />
+
+          <div class="bg-[#8A38F514] p-6 rounded-xl">
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Valid passport.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>University acceptance letter.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Proof of tuition fee payment, where required.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Evidence of sufficient financial resources.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Proof of accommodation.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Health insurance documentation.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Required immigration application forms.</span></p>
+          </div>
+
+          <br />
+          <p>Requirements and procedures depend on your nationality and individual circumstances.</p>
+          <br />
+          <p>Students from EU and EEA countries and Switzerland generally follow different residence registration procedures.</p>
+          <br />
+          <p>Start preparing your documents early and avoid booking non-refundable flights before receiving the necessary immigration approval.</p>
+          <br />
+          <p>Visit the <a href="https://oif.gov.hu/en/residence-of-the-student-pupil" target="_blank" class="text-hyperlink">Hungarian immigration authority's official student residence information</a> for the latest requirements.</p>
+        </div>
+        <br />
+
+        <div id="10">
+          <h2>10. Arrange Your Accommodation In Debrecen</h2>
+          <br />
+          <p>Finding a suitable place to live is an important part of preparing for university.</p>
+          <br />
+          <p>International students in Debrecen can explore several accommodation options, including university dormitories, student hostels, shared apartments and private flats.</p>
+          <br />
+          <p>When choosing accommodation, consider your monthly budget, distance from your faculty, access to public transportation, rental conditions and utility expenses.</p>
+          <br />
+          <p>University accommodation is subject to availability, so begin exploring your options early.</p>
+          <br />
+          <p>If you choose private accommodation, carefully review the rental agreement, confirm what is included in the rent and verify the property before transferring money.</p>
+          <br />
+          <p>Our <a href="https://southasia.edu.unideb.hu/blog/blog-details/finding-accommodation-in-debrecen-dorms-apartments-and-housing-tips/" target="_blank" class="text-hyperlink">student accommodation guide for Debrecen</a> explains the different housing options available to international students.</p>
+        </div>
+        <br />
+
+        <div id="11">
+          <h2>11. Prepare For Student Life In Hungary</h2>
+          <br />
+          <p>Moving to a new country brings exciting opportunities and new responsibilities.</p>
+          <br />
+          <p>Before arriving in Hungary, spend some time learning about Debrecen, Hungarian culture, public transportation and everyday life.</p>
+          <br />
+          <p>You can also start learning basic Hungarian expressions to help you communicate in shops, restaurants, and other public places.</p>
+          <br />
+
+          <h3>After arriving, make time to:</h3>
+          <br />
+
+          <div class="bg-[#E57E0014] p-6 rounded-xl">
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Attend university registration and orientation activities.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Learn how to use the Neptun academic administration system.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Become familiar with your faculty and campus facilities.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Connect with international student organizations.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Explore university libraries and sports facilities.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Develop a weekly study routine.</span></p>
+          </div>
+
+          <br />
+          <p>International students with an eligible Hungarian residence permit for studies may work up to 30 hours per week during their study period, subject to applicable immigration rules.</p>
+          <br />
+          <p>However, you should not rely entirely on part-time employment to finance your education.</p>
+          <br />
+          <p>Explore our <a href="https://southasia.edu.unideb.hu/blog/blog-details/University-of-Debrecen-Student-Life-Essential-Guide-for-Success/" target="_blank" class="text-hyperlink">University of Debrecen student life guide</a> to learn more about settling into your new academic environment.</p>
+        </div>
+        <br />
+
+        <div id="12">
+          <h2>12. Your Month-By-Month Study Planning Roadmap For 2027</h2>
+          <br />
+          <p>A clear timeline can make the preparation process easier to manage.</p>
+          <br />
+          <p>Here is a suggested roadmap for international students planning to begin their studies in September 2027.</p>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Month</th>
+                <th>What you should focus on</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>January</td>
+                <td>Choose your program, check eligibility, prepare documents and complete scholarship applications where applicable.</td>
+              </tr>
+              <tr>
+                <td>February</td>
+                <td>Submit scholarship applications before the deadline and continue preparing for entrance examinations.</td>
+              </tr>
+              <tr>
+                <td>March</td>
+                <td>Work on your self-funded application, review your finances and strengthen your academic preparation.</td>
+              </tr>
+              <tr>
+                <td>April</td>
+                <td>Complete pending documents and submit your application if you have not already done so.</td>
+              </tr>
+              <tr>
+                <td>May</td>
+                <td>Meet the 15 May application deadline and follow up on your application status.</td>
+              </tr>
+              <tr>
+                <td>June</td>
+                <td>Complete outstanding admission requirements and prepare financial and immigration documents.</td>
+              </tr>
+              <tr>
+                <td>July</td>
+                <td>Follow your admission or scholarship instructions, arrange accommodation and begin the residence permit process when eligible.</td>
+              </tr>
+              <tr>
+                <td>August</td>
+                <td>Prepare for travel, confirm accommodation and review university registration instructions.</td>
+              </tr>
+              <tr>
+                <td>September</td>
+                <td>Arrive in Debrecen, complete registration, attend orientation and begin your studies.</td>
+              </tr>
+              <tr>
+                <td>October to December</td>
+                <td>Establish your study routine, explore student activities and prepare for examinations.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>This is a suggested planning timeline rather than an official admissions or examination schedule. Your individual timeline will depend on your application status, academic program and immigration requirements.</p>
+        </div>
+        <br />
+
+        <div id="13">
+          <h2>Start Planning Your Future At The University Of Debrecen</h2>
+          <br />
+          <p>A successful study abroad experience begins with early preparation.</p>
+          <br />
+          <p>By choosing your academic program carefully, understanding admission requirements, arranging your finances and preparing your documents in advance, you can approach your 2027 studies with greater confidence.</p>
+          <br />
+          <p>At the University of Debrecen South Asia Regional Office, our team can guide you through program selection, eligibility requirements, scholarship opportunities, and the application process.</p>
+          <br />
+          <p>Whether you are completing high school, finishing your bachelor's degree or planning to pursue doctoral research, now is a good time to start preparing for your next academic step.</p>
+          <br />
+          <p><a href="https://apply.southasia.edu.unideb.hu/" target="_blank" class="text-hyperlink"><strong>Explore Our Academic Programs and Apply for September 2027</strong></a></p>
+          <br />
+          <p>We look forward to welcoming you to the University of Debrecen in 2027.</p>
+        </div>
+        <br />
+        
+        
+        
+        `
+
+  },
+  {
+      id: 117,
+      title: "New Year's Eve in Debrecen 2026/27: Student Guide",
+      blogTitle:
+        "12 Things to Do on New Year's Eve in Debrecen: A Guide for International Students" ,
+      slug: "12-things-to-do-on-new-years-eve-in-debreven-a-guide-for-international-students",
+      author: "Ahsan Naseem",
+      authorpic: "/A.png",
+      date: "December 11, 2026",
+      readTime: "15 min read",
+      image:
+        "/new-blog-articles/12-things-to-do-on-new-year's-eve-in-debrecen-a-guide-for-international-students/New Year's Eve in Debrecen 2026 27 Student Guide-cover-page-image.jpg",
+      innerimage:
+        "/new-blog-articles/12-things-to-do-on-new-year's-eve-in-debrecen-a-guide-for-international-students/New Year's Eve in Debrecen 2026 27 Student Guide-Inner_page_image.jpg",
+      comments: 4,
+      SEOdesc:
+        "Discover the best things to do on New Year's Eve in Debrecen, from free concerts and ice skating to Hungarian traditions, student events and travel tips.",
+      SEOkeywords: "New Year's Eve in Hungary, Debrecen New Year celebrations, things to do in Debrecen, University of Debrecen student life, Debrecen New Year's Eve 2026",
+      tags: [],
+      robots: "index, follow",
+             idNavigator: [
+            {
+              id: "1",
+              label: "New Year's Eve In Debrecen 2026/2027: Events At A Glance",
+              subheadings: [],
+            },
+            {
+              id: "2",
+              label: "1. Join The Free New Year's Eve Celebration At Kossuth Square",
+              subheadings: [],
+            },
+            {
+              id: "3",
+              label: "2. Go Ice Skating In The Heart Of Debrecen",
+              subheadings: [],
+            },
+            {
+              id: "4",
+              label: "3. Celebrate New Year's Eve At Lovarda",
+              subheadings: [],
+            },
+            {
+              id: "5",
+              label: "4. Organize An International New Year's Eve Gathering With Friends",
+              subheadings: [],
+            },
+            {
+              id: "6",
+              label: "5. Take A Winter Walk Through The Great Forest",
+              subheadings: [],
+            },
+            {
+              id: "7",
+              label: "6. Relax At Aquaticum Debrecen Thermal Baths",
+              subheadings: [],
+            },
+            {
+              id: "8",
+              label: "7. Experience Hungarian Culture At Csokonai National Theatre",
+              subheadings: [],
+            },
+            {
+              id: "9",
+              label: "8. Explore Contemporary Art At MODEM",
+              subheadings: [],
+            },
+            {
+              id: "10",
+              label: "9. Try Traditional Hungarian New Year Food",
+              subheadings: [],
+            },
+            {
+              id: "11",
+              label: "10. Discover Debrecen's Festive Light Trams And City Center",
+              subheadings: [],
+            },
+            {
+              id: "12",
+              label: "11. Plan A New Year's Eve Trip To Budapest",
+              subheadings: [],
+            },
+            {
+              id: "13",
+              label: "12. Reflect On Your Year And Set Goals For 2027",
+              subheadings: [],
+            },
+            {
+              id: "14",
+              label: "How Do Hungarians Celebrate New Year's Eve?",
+              subheadings: [],
+            },
+            {
+              id: "15",
+              label: "Useful Hungarian Words For New Year's Eve",
+              subheadings: [],
+            },
+            {
+              id: "16",
+              label: "How Much Does New Year's Eve In Debrecen Cost For Students?",
+              subheadings: [],
+            },
+            {
+              id: "17",
+              label: "Suggested New Year's Eve Plans For University Of Debrecen Students",
+              subheadings: [],
+            },
+            {
+              id: "18",
+              label: "Public Transport In Debrecen On New Year's Eve 2026",
+              subheadings: [],
+            },
+            {
+              id: "19",
+              label: "What Should International Students Wear On New Year's Eve In Debrecen?",
+              subheadings: [],
+            },
+            {
+              id: "20",
+              label: "Celebrating New Year's Eve Away From Home",
+              subheadings: [],
+            },
+            {
+              id: "21",
+              label: "Safety Tips For International Students On New Year's Eve",
+              subheadings: [],
+            },
+            {
+              id: "22",
+              label: "Things To Remember Before New Year's Day",
+              subheadings: [],
+            },
+            {
+              id: "23",
+              label: "Welcome The New Year At The University Of Debrecen",
+              subheadings: [],
+            },
+            {
+              id: "24",
+              label: "Frequently Asked Questions About New Year's Eve In Debrecen",
+              subheadings: [],
+            },
+          ],
+          faqs: [
+          {
+            question: "Where is the main New Year's Eve celebration in Debrecen?",
+            answer:
+              "The main public New Year's Eve celebration takes place at Kossuth Square in the city center, near the Reformed Great Church.",
+          },
+          {
+            question: "Is the New Year's Eve celebration at Kossuth Square free?",
+            answer:
+              "Yes. The BÚÉK Debrecen street party on 31 December 2026 is listed as a free public event.",
+          },
+          {
+            question: "What time does the New Year's Eve celebration start in Debrecen?",
+            answer:
+              "The announced city-center celebration starts at 8:00 PM on 31 December 2026 and is scheduled to continue until 2:00 AM on 1 January 2027.",
+          },
+          {
+            question: "Will there be official New Year's Eve fireworks in Debrecen in 2026?",
+            answer:
+              "The Municipality of Debrecen has confirmed that it does not plan to organize a municipal fireworks display for New Year's Eve 2026.",
+          },
+          {
+            question: "Can international students celebrate New Year's Eve without drinking alcohol?",
+            answer:
+              "Yes. International students can enjoy live music, ice skating, cultural activities, winter walks, dinner gatherings and many other alcohol-free experiences.",
+          },
+          {
+            question: "Is the Christmas market open on New Year's Eve in Debrecen?",
+            answer:
+              "The official Debrecen Advent Christmas Market ends on 23 December 2026. However, the outdoor ice rink remains open until 10 January 2027.",
+          },
+          {
+            question: "Does public transport operate after midnight on New Year's Eve?",
+            answer:
+              "Yes. DKV has announced special late-night tram services and selected additional bus and trolleybus departures. Check the official holiday timetable for your specific journey.",
+          },
+          {
+            question: "What traditional food do Hungarians eat on New Year's Day?",
+            answer:
+              "Lentils and pork are popular traditional New Year foods associated with prosperity and good fortune. Students can adapt traditional recipes to suit their dietary preferences.",
+          },
+          {
+            question: "Can I celebrate New Year's Eve in Debrecen on a limited budget?",
+            answer:
+              "Yes. You can attend the free Kossuth Square celebration, explore the Great Forest, walk through the city center and organize a shared dinner with friends.",
+          },
+          {
+            question: "Is 1 January a public holiday in Hungary?",
+            answer:
+              "Yes. New Year's Day is a public holiday, and many shops, banks and public offices are closed.",
+          },
+          {
+            question: "How do you say Happy New Year in Hungarian?",
+            answer:
+              "You can say Boldog új évet! The abbreviation BÚÉK is also commonly used in Hungary.",
+          },
+        ],
+       
+
+        content:`
+        
+        <div id="">
+            <p><strong>What is it like to celebrate New Year's Eve in Hungary as an international student?</strong></p>
+            <br />
+            <p>Imagine spending the final evening of the year with friends from different parts of the world, enjoying live music in the city center, trying Hungarian traditions and counting down to midnight in front of one of Debrecen's most iconic landmarks.</p>
+            <br />
+            <p>At the University of Debrecen, your experience goes beyond lectures, examinations and academic life. Studying in Hungary also gives you an opportunity to explore a new culture, meet people from different backgrounds and create memories outside the classroom.</p>
+            <br />
+            <p>Whether this is your first New Year's Eve away from home or you have already spent several years in Hungary, there are plenty of ways to welcome 2027 in Debrecen.</p>
+            <br />
+            <p>From free outdoor celebrations and ice skating to thermal baths and international gatherings, here are some of the best things to do on New Year's Eve in Debrecen as an international student.</p>
+          </div>
+          <br />
+
+          <div id="1">
+            <h2>New Year's Eve In Debrecen 2026/2027: Events At A Glance</h2>
+            <br />
+            <p>New Year's Eve falls on Thursday, 31 December 2026. Several events and activities have already been announced across the city.</p>
+            <br />
+
+            <table class="w-full overflow-x-auto timeline-table">
+              <thead>
+                <tr>
+                  <th>Activity</th>
+                  <th>Location</th>
+                  <th>Time on 31 December 2026</th>
+                  <th>Admission</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>New Year's Eve street party</td>
+                  <td>Kossuth Square</td>
+                  <td>8:00 PM to 2:00 AM</td>
+                  <td>Free</td>
+                </tr>
+                <tr>
+                  <td>Outdoor ice skating</td>
+                  <td>Advent Ice Rink</td>
+                  <td>9:00 AM to 1:00 AM</td>
+                  <td>Paid</td>
+                </tr>
+                <tr>
+                  <td>New Year's Eve theatre performance</td>
+                  <td>Csokonai Theatre</td>
+                  <td>11:00 AM and 5:00 PM</td>
+                  <td>Paid</td>
+                </tr>
+                <tr>
+                  <td>Contemporary art exhibitions</td>
+                  <td>MODEM</td>
+                  <td>10:00 AM to 2:00 PM</td>
+                  <td>Free and paid exhibitions</td>
+                </tr>
+                <tr>
+                  <td>Retro New Year's Eve celebration</td>
+                  <td>Lovarda</td>
+                  <td>Evening</td>
+                  <td>Paid</td>
+                </tr>
+                <tr>
+                  <td>Winter spa experience</td>
+                  <td>Aquaticum Debrecen</td>
+                  <td>Facility-specific holiday hours</td>
+                  <td>Paid</td>
+                </tr>
+                <tr>
+                  <td>Great Forest winter walk</td>
+                  <td>Nagyerdő</td>
+                  <td>Daytime recommended</td>
+                  <td>Free</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <br />
+            <p>All times are in Hungarian local time (CET). Event schedules, opening hours and ticket availability may change, so check the official event websites before visiting.</p>
+          </div>
+          <br />
+
+          <div id="2">
+            <h2>1. Join The Free New Year's Eve Celebration At Kossuth Square</h2>
+            <br />
+            <p>If you want to experience how Debrecen welcomes the New Year, Kossuth Square (Kossuth tér) is a great place to start.</p>
+            <br />
+            <p>Located in the heart of the city, in front of the Reformed Great Church, the square brings together local residents, international students and visitors for an evening of music and celebrations.</p>
+            <br />
+            <p>For New Year's Eve 2026, the city is hosting <strong>BÚÉK Debrecen</strong>, a free outdoor street party featuring live performances and DJs.</p>
+            <br />
+
+            <h3>Official New Year's Eve 2026 program</h3>
+            <br />
+
+            <table class="w-full overflow-x-auto timeline-table">
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>Performance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>8:00 PM</td>
+                  <td>Abrakazabra featuring Ádám Szabó</td>
+                </tr>
+                <tr>
+                  <td>9:00 PM</td>
+                  <td>Forever Young with DJ Németi</td>
+                </tr>
+                <tr>
+                  <td>10:00 PM</td>
+                  <td>Demjén tribute music with Abrakazabra</td>
+                </tr>
+                <tr>
+                  <td>11:00 PM</td>
+                  <td>Abrakazabra featuring Jenni Szirota</td>
+                </tr>
+                <tr>
+                  <td>12:00 PM</td>
+                  <td>Welcome to 2027</td>
+                </tr>
+                <tr>
+                  <td>12:00 AM to 2:00 AM</td>
+                  <td>Music and celebrations with DJ Sunny</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <br />
+
+            <div class="bg-[#22C55E14] p-6 rounded-xl">
+              <p>The event is free to attend, making it an excellent option for students who want to celebrate without spending much.</p>
+              <br />
+              <p>You do not need to understand Hungarian to enjoy the music, meet new people or take part in the midnight countdown</p>
+              <br />
+              <div class="flex items-center gap-2">
+                <div class="bg-[#22C55E14] p-2 rounded-md">
+                  <img src="/new-blog-articles/common/location_icon_green.png" alt="" class="h-6 w-6 object-cover"/>
+                </div>
+                <p><strong>Location:</strong> Kossuth Square, Debrecen</p>
+              </div>
+              <br />
+              <div class="flex items-center gap-2">
+                <div class="bg-[#22C55E14] p-2 rounded-md">
+                  <img src="/new-blog-articles/common/internet_icon_green.png" alt="" class="h-6 w-6 object-cover"/>
+                </div>
+                <p><strong>Official event information:</strong> <a href="https://debreceniprogramok.com/hu/programok/buek-debrecen" target="_blank" class="text-hyperlink">BÚÉK Debrecen</a></p>
+              </div>
+            </div>
+          </div>
+          <br />
+                  <div id="">
+          <p><strong>Will there be fireworks in Debrecen on New Year's Eve?</strong></p>
+          <br />
+          <p>The Municipality of Debrecen has confirmed that it does not plan to organize an official municipal fireworks display for New Year's Eve 2026.</p>
+          <br />
+          <p>The city-center celebration will instead focus on music, dancing and welcoming the New Year together.</p>
+          <br />
+          <p>Private fireworks may still be present in some areas. Stay a safe distance away and follow local safety instructions.</p>
+        </div>
+        <br />
+
+        <div id="3">
+          <h2>2. Go Ice Skating In The Heart Of Debrecen</h2>
+          <br />
+          <p>Have you ever tried ice skating outdoors during winter?</p>
+          <br />
+          <p>For international students coming from warmer countries, ice skating can be a completely new experience.</p>
+          <br />
+          <p>The Advent Ice Rink in central Debrecen offers an opportunity to enjoy this winter activity surrounded by the city's historic buildings and festive atmosphere.</p>
+          <br />
+          <p>Even if you have never skated before, you can visit with friends and learn at your own pace.</p>
+          <br />
+
+          <h3>New Year's Eve ice rink opening hours and prices</h3>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Details</th>
+                <th>Information</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Location</td>
+                <td>Kossuth Square</td>
+              </tr>
+              <tr>
+                <td>31 December 2026</td>
+                <td>9:00 AM to 1:00 AM the following morning</td>
+              </tr>
+              <tr>
+                <td>1 January 2027</td>
+                <td>10:00 AM to 8:00 PM</td>
+              </tr>
+              <tr>
+                <td>Season ends</td>
+                <td>10 January 2027</td>
+              </tr>
+              <tr>
+                <td>Admission</td>
+                <td>2,500 HUF</td>
+              </tr>
+              <tr>
+                <td>Skate rental</td>
+                <td>2,500 HUF</td>
+              </tr>
+              <tr>
+                <td>Spectator ticket</td>
+                <td>500 HUF</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>Tickets are available at the on-site ticket office. If you need to rent skates, budget at least 5,000 HUF for admission and rental, excluding any additional fees or applicable deposits.</p>
+          <br />
+          <p>Wear warm clothing and gloves, and follow the rink's safety instructions. Beginners may also benefit from wearing a helmet.</p>
+          <br />
+          <p>The outdoor rink may temporarily close because of unfavorable weather or ice conditions.</p>
+          <br />
+          <p>Although the Debrecen Christmas Market officially ends on 23 December 2026, the ice rink continues operating into January.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <div class="flex items-center gap-2">
+              <div class="bg-[#22C55E14] p-2 rounded-md">
+                <img src="/new-blog-articles/common/internet_icon_green.png" alt="website link" class="h-6 w-6 object-cover"/>
+              </div>
+              <p><strong>Official event information:</strong> <a href="https://debreceniadvent.hu/en/attraction/ice-rink/" target="_blank" class="text-hyperlink">Debrecen Advent Ice Rink</a></p>
+            </div>
+          </div>
+        </div>
+        <br />
+
+        <div id="4">
+          <h2>3. Celebrate New Year's Eve At Lovarda</h2>
+          <br />
+          <p>Many University of Debrecen students are familiar with Lovarda, a cultural and conference center that hosts concerts, social gatherings and entertainment throughout the year.</p>
+          <br />
+          <p>Located near the university's Kassai Road Campus, Lovarda is also organizing a special New Year's Eve event for 2026.</p>
+          <br />
+          <p>This year's celebration takes inspiration from the music and fashion of the 1980s.</p>
+          <br />
+          <p>The announced program includes live music featuring popular songs by ABBA and Boney M., a buffet dinner, retro games, a photo booth and themed entertainment.</p>
+          <br />
+          <p>It is a good option if you prefer an indoor celebration with live music, food and a planned evening program.</p>
+          <br />
+          <p>Unlike the public celebration at Kossuth Square, this is a ticketed event. Check the ticket price, menu, availability, and any dietary requirements before making a reservation.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <div class="flex items-center gap-2">
+              <div class="bg-[#22C55E14] p-2 rounded-md">
+                <img src="/new-blog-articles/common/location_icon_green.png" alt="location" class="h-6 w-6 object-cover"/>
+              </div>
+              <p><strong>Location:</strong> Lovarda, Kassai út 26, Debrecen</p>
+            </div>
+            <br />
+            <div class="flex items-center gap-2">
+              <div class="bg-[#22C55E14] p-2 rounded-md">
+                <img src="/new-blog-articles/common/internet_icon_green.png" alt="website link" class="h-6 w-6 object-cover"/>
+              </div>
+              <p><strong>Official event and ticket information:</strong> <a href="https://lovarda.hu/en/new-years-eve" target="_blank" class="text-hyperlink">New Year's Eve at Lovarda</a></p>
+            </div>
+          </div>
+        </div>
+        <br />
+
+                <div id="5">
+          <h2>4. Organize An International New Year's Eve Gathering With Friends</h2>
+          <br />
+          <p>You do not need to attend a large event to enjoy New Year's Eve.</p>
+          <br />
+          <p>One of the most rewarding parts of studying at the University of Debrecen is meeting students from different countries and cultural backgrounds.</p>
+          <br />
+          <p>New Year's Eve is a wonderful opportunity to bring those cultures together.</p>
+          <br />
+          <p>You could organize a small gathering with your classmates, roommates or friends and ask everyone to bring something from their home country.</p>
+          <br />
+
+          <div class="bg-[#F3F8FF] p-6 rounded-xl">
+            <p>Here are some ideas:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Prepare an international dinner together.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Organize a multicultural potluck.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Play board games or host a quiz.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Share traditional New Year customs from your country.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Create an international music playlist.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Watch New Year countdowns from different countries.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Take group photographs to remember your year in Hungary.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Exchange personal and academic goals for 2027.</span></p>
+          </div>
+
+          <br />
+          <p>You can also connect with other students through our International Student Union (ISU), university student communities and faculty groups.</p>
+          <br />
+          <p>Check their official social media pages for any additional holiday gatherings or student-organized events.</p>
+          <br />
+          <p>If you live in university accommodation, remember to follow your residence's visitor, noise and common-area rules.</p>
+          <br />
+          <p>Learn more about <a href="https://edu.unideb.hu/p/student-life" target="_blank" class="text-hyperlink">student life and student organizations at the University of Debrecen</a>.</p>
+        </div>
+        <br />
+
+                <div id="6">
+          <h2>5. Take A Winter Walk Through The Great Forest</h2>
+          <br />
+          <p>Not everyone wants to spend New Year's Eve at a party. If you prefer a peaceful celebration, spend part of the day exploring Nagyerdő, also known as the Great Forest.</p>
+          <br />
+          <p>Located near the University of Debrecen's main campus, the Great Forest is one of the city's best-known natural areas.</p>
+          <br />
+          <p>You can walk along the park's pathways, enjoy the winter scenery and take a break from academic responsibilities.</p>
+          <br />
+
+          <div class="bg-[#8A38F514] p-6 rounded-xl">
+            <p>Some places worth exploring include:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Lake Békás.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Nagyerdei Park.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>The surroundings of Nagyerdei Stadium.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Egyetem Square.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>The exterior of the University of Debrecen's Main Building.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>The walking paths around the Great Forest Water Tower.</span></p>
+          </div>
+
+          <br />
+          <p>Bring a warm drink, take photographs with friends or simply enjoy a quiet afternoon before the evening celebrations.</p>
+          <br />
+          <p>If it has snowed, the Great Forest can offer a particularly beautiful winter setting. However, snowfall is not guaranteed.</p>
+          <br />
+          <p>Plan your walk during daylight, wear suitable footwear and avoid walking onto frozen lakes or ponds.</p>
+          <br />
+          <p>Exploring Nagyerdő is also one of the easiest ways to enjoy Debrecen without spending money on entertainment.</p>
+          <br />
+          <p>Discover more in our <a href="https://southasia.edu.unideb.hu/blog/blog-details/life-in-debrecen-a-complete-guide-for-international-students/" target="_blank" class="text-hyperlink">complete guide to life in Debrecen for international students</a>.</p>
+        </div>
+        <br />
+
+                <div id="7">
+          <h2>6. Relax At Aquaticum Debrecen Thermal Baths</h2>
+          <br />
+          <p>Hungary is well known for its thermal bathing culture, and you do not need to travel to Budapest to experience it.</p>
+          <br />
+          <p>Aquaticum Debrecen, located in the Great Forest area, offers thermal pools, wellness facilities and an indoor Mediterranean adventure bath.</p>
+          <br />
+          <p>After a busy academic semester, spending a few hours in warm water can be a relaxing way to end the year.</p>
+          <br />
+          <p>Depending on the facility and ticket you choose, you can enjoy thermal bathing, indoor swimming, wellness treatments or sauna experiences.</p>
+          <br />
+          <p>Aquaticum has announced special opening arrangements for the winter holiday period, including New Year's Eve and New Year's Day.</p>
+          <br />
+          <p>Different facilities have different opening hours, and some festive hotel programs are reserved for hotel guests. Check which facilities are included in your ticket before visiting.</p>
+          <br />
+          <p>Remember to bring appropriate swimwear, a towel and any other items required by the facility.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <div class="flex items-center gap-2">
+              <div class="bg-[#22C55E14] p-2 rounded-md">
+                <img src="/new-blog-articles/common/location_icon_green.png" alt="" class="h-6 w-6 object-cover"/>
+              </div>
+              <p><strong>Location:</strong> Nagyerdő Park 1, Debrecen</p>
+            </div>
+            <br />
+            <div class="flex items-center gap-2">
+              <div class="bg-[#22C55E14] p-2 rounded-md">
+                <img src="/new-blog-articles/common/internet_icon_green.png" alt="" class="h-6 w-6 object-cover"/>
+              </div>
+              <p><strong>Official information:</strong> <a href="https://www.aquaticum.hu/en/spa/nyitvatartas-unnep" target="_blank" class="text-hyperlink">Aquaticum holiday opening hours</a></p>
+            </div>
+          </div>
+        </div>
+        <br />
+
+          <div id="8">
+          <h2>7. Experience Hungarian Culture At Csokonai National Theatre</h2>
+          <br />
+          <p>If you enjoy music, performing arts or cultural experiences, consider visiting Csokonai National Theatre.</p>
+          <br />
+          <p>The theatre is an important part of Debrecen's cultural identity and offers a different way to spend New Year's Eve.</p>
+          <br />
+          <p>On 31 December 2026, the theatre has scheduled two performances of Csókos asszony, a Hungarian operetta composed by Béla Zerkovitz.</p>
+          <br />
+          <p>An operetta combines music, singing, acting and storytelling, often with humorous or romantic themes.</p>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Performance details</th>
+                <th>Information</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Production</td>
+                <td>Csókos asszony</td>
+              </tr>
+              <tr>
+                <td>Date</td>
+                <td>31 December 2026</td>
+              </tr>
+              <tr>
+                <td>First performance</td>
+                <td>11:00 AM</td>
+              </tr>
+              <tr>
+                <td>Season ends</td>
+                <td>5:00 PM</td>
+              </tr>
+              <tr>
+                <td>Venue</td>
+                <td>Csokonai Teátrum</td>
+              </tr>
+              <tr>
+                <td>Duration</td>
+                <td>Approximately four hours, including two intervals</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>The performance is primarily in Hungarian, so international students should check language accessibility before purchasing tickets.</p>
+          <br />
+          <p>The theatre has also announced special discount conditions for its 30 and 31 December performances. Regular student discounts do not apply to these particular shows.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <div class="flex items-center gap-2">
+              <div class="bg-[#22C55E14] p-2 rounded-md">
+                <img src="/new-blog-articles/common/location_icon_green.png" alt="" class="h-6 w-6 object-cover"/>
+              </div>
+              <p><strong>Location:</strong> Kossuth utca 10, Debrecen</p>
+            </div>
+            <br />
+            <div class="flex items-center gap-2">
+              <div class="bg-[#22C55E14] p-2 rounded-md">
+                <img src="/new-blog-articles/common/internet_icon_green.png" alt="" class="h-6 w-6 object-cover"/>
+              </div>
+              <p><strong>Official information:</strong> <a href="https://csokonaiszinhaz.hu/eloadasok/zerkovitz-bela-csokos-asszony/" target="_blank" class="text-hyperlink">Csokonai National Theatre</a></p>
+            </div>
+          </div>
+        </div>
+        <br />
+
+                <div id="9">
+          <h2>8. Explore Contemporary Art At MODEM</h2>
+          <br />
+          <p>New Year's Eve does not have to begin after sunset.</p>
+          <br />
+          <p>If you are interested in art, design, photography or creative expression, visit MODEM, Debrecen's Modern and Contemporary Arts Centre.</p>
+          <br />
+          <p>Located close to the city center, MODEM hosts exhibitions featuring Hungarian and international artists.</p>
+          <br />
+          <p>It is an excellent indoor activity for students who want to explore the city's cultural scene during the winter.</p>
+          <br />
+          <p>According to its published holiday schedule, MODEM will be open from 10:00 AM to 2:00 PM on 31 December 2026.</p>
+          <br />
+
+          <h3>MODEM admission prices for students</h3>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Ticket type</th>
+                <th>Published student price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Combined exhibition ticket</td>
+                <td>2,500 HUF</td>
+              </tr>
+              <tr>
+                <td>Idővárrás exhibition</td>
+                <td>1,250 HUF</td>
+              </tr>
+              <tr>
+                <td>Életművelők exhibition</td>
+                <td>1,000 HUF</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>Some exhibitions may also offer free admission.</p>
+          <br />
+          <p>Bring your valid student ID and check the current exhibition schedule before visiting.</p>
+          <br />
+          <p>The venue also lists benefits for University of Debrecen UniPass cardholders, subject to its discount conditions.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <div class="flex items-center gap-2">
+              <div class="bg-[#22C55E14] p-2 rounded-md">
+                <img src="/new-blog-articles/common/internet_icon_green.png" alt="" class="h-6 w-6 object-cover"/>
+              </div>
+              <p><strong>Official information:</strong> <a href="https://modemart.hu/latogatoi-informacio/" target="_blank" class="text-hyperlink">MODEM visitor information</a></p>
+            </div>
+          </div>
+        </div>
+        <br />
+
+                <div id="10">
+          <h2>9. Try Traditional Hungarian New Year Food</h2>
+          <br />
+          <p>Food is an important part of New Year celebrations in Hungary.</p>
+          <br />
+          <p>Many Hungarian families prepare traditional meals based on customs and folk beliefs associated with good fortune, prosperity and happiness.</p>
+          <br />
+          <p>For an international student, trying some of these dishes is a simple way to learn more about Hungarian culture.</p>
+          <br />
+
+          <h3>Lentils (Lencse)</h3>
+          <br />
+          <p>Lentils are among the most popular New Year foods in Hungary.</p>
+          <br />
+          <p>According to Hungarian tradition, their small, coin-like shape represents wealth and prosperity. Many people eat lentil soup or lentil stew on New Year's Day in the hope of having a successful year.</p>
+          <br />
+          <p>A vegetarian lentil dish can also be an excellent option for students with different dietary preferences.</p>
+          <br />
+
+          <h3>Roast pork (Sertéssült)</h3>
+          <br />
+          <p>In Hungarian folklore, pigs are associated with good fortune because of their forward-rooting movement.</p>
+          <br />
+          <p>For this reason, pork appears in many traditional New Year meals.</p>
+          <br />
+
+          <h3>Sausages (Virsli)</h3>
+          <br />
+          <p>Frankfurter-style sausages are commonly enjoyed during New Year's Eve celebrations, particularly around midnight.</p>
+          <br />
+
+          <h3>Marzipan pigs</h3>
+          <br />
+          <p>Small marzipan sweets shaped like pigs are another traditional symbol of good luck and prosperity.</p>
+          <br />
+
+          <h3>Rétes</h3>
+          <br />
+          <p>Rétes is a Hungarian strudel that can contain apple, cherry, poppy seed or other fillings. In some New Year traditions, stretching the pastry is associated with a long and fortunate life.</p>
+          <br />
+
+          <p>If you follow a halal, vegetarian, vegan or other specific diet, always check ingredients before ordering traditional dishes. Lentil soups and stews, for example, may contain meat, pork fat or meat-based stock.</p>
+          <br />
+          <p>You can also prepare your own version of a traditional Hungarian dish with ingredients that suit your dietary requirements.</p>
+          <br />
+          <p>Read our <a href="https://southasia.edu.unideb.hu/blog/blog-details/Gastronomy-in-the-University-of-Debrecen-A-Complete-Guide-for-International-Students/" target="_blank" class="text-hyperlink">guide to gastronomy at the University of Debrecen</a> to discover more about Hungarian and international food options.</p>
+        </div>
+        <br />
+
+        <div id="11">
+          <h2>10. Discover Debrecen's Festive Light Trams And City Center</h2>
+          <br />
+          <p>Debrecen becomes especially attractive during the winter holiday season.</p>
+          <br />
+          <p>Decorated streets, historic architecture and seasonal lights create opportunities to explore the city from a different perspective.</p>
+          <br />
+          <p>One of the seasonal highlights is the festive light fleet operated by DKV, Debrecen's public transport provider.</p>
+          <br />
+          <p>The decorated vehicles are scheduled to operate during the holiday season until 6 January 2027.</p>
+          <br />
+          <p>You can check the published schedule and enjoy a festive tram ride with friends.</p>
+          <br />
+
+          <div class="bg-[#E57E0014] p-6 rounded-xl">
+            <p>Other places to explore in the city center include:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Piac Street.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Kossuth Square.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>The Reformed Great Church.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Dósa Nádor Square.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Hal köz.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>The exterior of the Reformed College of Debrecen.</span></p>
+          </div>
+
+          <br />
+          <p>Stop for a warm coffee or hot chocolate, take photographs and enjoy the city's winter atmosphere.</p>
+          <br />
+          <p>Remember that cafés, attractions and restaurants may operate reduced hours on 31 December.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <div class="flex items-center gap-2">
+              <div class="bg-[#22C55E14] p-2 rounded-md">
+                <img src="/new-blog-articles/common/internet_icon_green.png" alt="" class="h-6 w-6 object-cover"/>
+              </div>
+              <p><strong>Official transport information:</strong> <a href="https://dkv.hu/en/news/1020/light-fleet-schedule" target="_blank" class="text-hyperlink">DKV festive light fleet schedule</a></p>
+            </div>
+          </div>
+        </div>
+        <br />
+
+        <div id="12">
+          <h2>11. Plan A New Year's Eve Trip To Budapest</h2>
+          <br />
+          <p>If you have already explored Debrecen and want to experience New Year's Eve in another Hungarian city, Budapest is another option.</p>
+          <br />
+          <p>Hungary's capital offers a variety of cultural experiences, historic landmarks and celebrations.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <p>During your visit, you could explore:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>The Hungarian Parliament Building.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>The banks of the Danube River.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Fisherman's Bastion.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Buda Castle.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>St. Stephen's Basilica.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Heroes' Square.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Thermal baths and winter attractions.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Ticketed New Year's Eve events.</span></p>
+          </div>
+
+          <br />
+          <p>However, traveling during the holiday period requires additional planning.</p>
+          <br />
+          <p>Accommodation, train tickets and popular events may be in high demand. Public transport may also operate on special holiday schedules.</p>
+          <br />
+          <p>Book your journey in advance, confirm your return transport and avoid assuming that regular late-night trains will be available.</p>
+          <br />
+          <p>You can check train schedules and ticket availability through the <a href="https://www.mavcsoport.hu/en" target="_blank" class="text-hyperlink">official MÁV website</a>.</p>
+          <br />
+          <p>If you have examinations in early January or want to keep your expenses low, staying in Debrecen may be a more practical option.</p>
+          <br />
+          <p>For more travel ideas, explore our guide to <a href="https://southasia.edu.unideb.hu/blog/blog-details/Weekend-Getaways-from-Debrecen-Exploring-Europe-on-a-Student-Budget/" target="_blank" class="text-hyperlink">weekend getaways from Debrecen on a student budget</a>.</p>
+        </div>
+        <br />
+
+                <div id="13">
+          <h2>12. Reflect On Your Year And Set Goals For 2027</h2>
+          <br />
+          <p>New Year's Eve is also a good opportunity to reflect on your personal and academic progress.</p>
+          <br />
+          <p>Think about everything you have experienced during your time in Hungary.</p>
+          <br />
+          <p>Perhaps you moved abroad for the first time, completed a challenging semester, learned some Hungarian words or made friends from countries you had never visited before.</p>
+          <br />
+          <p>These experiences are worth recognizing.</p>
+          <br />
+
+          <div class="bg-[#F3F8FF] p-6 rounded-xl">
+            <p>You can use the final evening of the year to:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Review your academic achievements.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Identify areas where you want to improve.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Set realistic study goals.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Plan your upcoming examinations.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Create a personal savings plan.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Learn more Hungarian.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Explore internship and research opportunities.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Join a university club or student organization.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Develop healthier daily routines.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Plan places you would like to visit in Hungary.</span></p>
+          </div>
+
+          <br />
+          <p>Your goals do not need to be complicated. Start with small, achievable steps that support your academic and personal development.</p>
+        </div>
+        <br />
+
+        <div id="14">
+          <h2>How Do Hungarians Celebrate New Year's Eve?</h2>
+          <br />
+          <p>New Year's Eve is known as Szilveszter in Hungarian, while New Year's Day is called Újév.</p>
+          <br />
+          <p>Like many countries, Hungary celebrates the arrival of the New Year through gatherings, music, countdowns, and festive meals.</p>
+          <br />
+          <p>However, there are also several unique Hungarian traditions.</p>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Hungarian tradition</th>
+                <th>Traditional meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Eating lentils</td>
+                <td>Prosperity and wealth</td>
+              </tr>
+              <tr>
+                <td>Eating pork</td>
+                <td>Good fortune</td>
+              </tr>
+              <tr>
+                <td>Making noise at midnight</td>
+                <td>Traditionally believed to drive away bad luck</td>
+              </tr>
+              <tr>
+                <td>Giving marzipan pigs</td>
+                <td>Giving marzipan pigs</td>
+              </tr>
+              <tr>
+                <td>Eating strudel</td>
+                <td>A long and fortunate life in some traditions</td>
+              </tr>
+              <tr>
+                <td>Singing the Hungarian national anthem at midnight</td>
+                <td>A traditional way of welcoming the New Year</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>These are cultural customs and folk beliefs rather than rules everyone follows.</p>
+          <br />
+          <p>As an international student, you can participate in the traditions that interest you while respecting your own cultural and religious preferences.</p>
+          <br />
+          <p>You can learn more about local celebrations in our <a href="https://southasia.edu.unideb.hu/blog/blog-details/Festivals-and-Traditions-in-Hungary-A-Cultural-Calendar-for-New-Students/" target="_blank" class="text-hyperlink">guide to festivals and traditions in Hungary</a>.</p>
+        </div>
+        <br />
+
+        <div id="15">
+          <h2>Useful Hungarian Words For New Year's Eve</h2>
+          <br />
+          <p>Learning a few Hungarian expressions can help you connect with local people during the celebrations.</p>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Hungarian</th>
+                <th>English</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Boldog új évet!</td>
+                <td>Happy New Year!</td>
+              </tr>
+              <tr>
+                <td>BÚÉK</td>
+                <td>Abbreviation for wishing someone a happy New Year</td>
+              </tr>
+              <tr>
+                <td>Szilveszter</td>
+                <td>New Year's Eve</td>
+              </tr>
+              <tr>
+                <td>Újév</td>
+                <td>New Year</td>
+              </tr>
+              <tr>
+                <td>Éjfél</td>
+                <td>Midnight</td>
+              </tr>
+              <tr>
+                <td>Köszönöm</td>
+                <td>Thank you</td>
+              </tr>
+              <tr>
+                <td>Jó estét!</td>
+                <td>Good evening!</td>
+              </tr>
+              <tr>
+                <td>Viszontlátásra!</td>
+                <td>Goodbye!</td>
+              </tr>
+              <tr>
+                <td>Egészségedre!</td>
+                <td>Cheers!</td>
+              </tr>
+              <tr>
+                <td>Beszél angolul?</td>
+                <td>Do you speak English?</td>
+              </tr>
+              <tr>
+                <td>Segítség!</td>
+                <td>Help!</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>You will probably notice the expression BÚÉK on event posters, decorations and New Year messages across Hungary.</p>
+          <br />
+          <p>It stands for Boldog új évet kívánok, meaning "I wish you a happy New Year."</p>
+        </div>
+        <br />
+
+        <div id="16">
+          <h2>How Much Does New Year's Eve In Debrecen Cost For Students?</h2>
+          <br />
+          <p>Celebrating New Year's Eve does not have to be expensive.</p>
+          <br />
+          <p>Debrecen offers several free activities, including the public city-center celebration and outdoor walks.</p>
+          <br />
+          <p>Your total expenses will depend on your choice of food, entertainment and transport.</p>
+          <br />
+
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Activity</th>
+                <th>Admission or indicative cost</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Kossuth Square New Year's Eve celebration</td>
+                <td>Free</td>
+              </tr>
+              <tr>
+                <td>Walking through the Great Forest</td>
+                <td>Free</td>
+              </tr>
+              <tr>
+                <td>Exploring the city center</td>
+                <td>Free</td>
+              </tr>
+              <tr>
+                <td>MODEM-selected student exhibitions</td>
+                <td>1,000–2,500 HUF</td>
+              </tr>
+              <tr>
+                <td>Outdoor ice skating admission</td>
+                <td>2,500 HUF</td>
+              </tr>
+              <tr>
+                <td>Skate rental</td>
+                <td>2,500 HUF</td>
+              </tr>
+              <tr>
+                <td>Dinner with friends at home</td>
+                <td>Depends on shared grocery expenses</td>
+              </tr>
+              <tr>
+                <td>Aquaticum</td>
+                <td>Depends on the selected facility and ticket</td>
+              </tr>
+              <tr>
+                <td>Lovarda or other ticketed events</td>
+                <td>Depends on the event</td>
+              </tr>
+              <tr>
+                <td>Public transport</td>
+                <td>Depends on your valid ticket or pass</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>The listed venue prices reflect information available at the time of writing and may change.</p>
+          <br />
+
+          <h3>How to celebrate New Year's Eve on a student budget</h3>
+          <br />
+
+          <div class="bg-[#E57E0014] p-6 rounded-xl">
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Attend the free Kossuth Square celebration.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Prepare dinner at home with friends.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Use your valid student public transport pass.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Take advantage of applicable student discounts.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Choose free outdoor activities.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Set a spending limit before going out.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#FC791A] rounded-full mt-[5px] mr-2"></span><span>Keep some money available for your return journey.</span></p>
+          </div>
+
+          <br />
+          <p>You can have an enjoyable New Year's Eve without purchasing expensive party tickets or dining at high-end restaurants.</p>
+          <br />
+          <p>For everyday financial planning, read our <a href="https://southasia.edu.unideb.hu/blog/blog-details/Cost-of-Living-in-Debrecen-Budgeting-Tips-for-International-Students/" target="_blank" class="text-hyperlink">cost of living in Debrecen and budgeting guide for international students</a>.</p>
+        </div>
+        <br />
+
+                <div id="17">
+          <h2>Suggested New Year's Eve Plans For University Of Debrecen Students</h2>
+          <br />
+          <p>Still wondering how to organize your day? Here are three sample plans based on different interests and budgets.</p>
+          <br />
+
+          <h3>Option 1: Budget-friendly New Year's Eve</h3>
+          <br />
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Activity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>12:00 PM</td>
+                <td>Prepare lunch with friends</td>
+              </tr>
+              <tr>
+                <td>2:00 PM</td>
+                <td>Walk through the Great Forest</td>
+              </tr>
+              <tr>
+                <td>5:00 PM</td>
+                <td>Return home and prepare dinner</td>
+              </tr>
+              <tr>
+                <td>8:00 PM</td>
+                <td>Attend the free Kossuth Square celebration</td>
+              </tr>
+              <tr>
+                <td>12:00 AM</td>
+                <td>Welcome the New Year</td>
+              </tr>
+              <tr>
+                <td>After midnight</td>
+                <td>Return to your accommodation using available transport</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+
+          <h3>Option 2: Cultural and winter experience</h3>
+          <br />
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Activity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>10:00 AM</td>
+                <td>Visit MODEM</td>
+              </tr>
+              <tr>
+                <td>12:30 PM</td>
+                <td>Enjoy lunch in the city center</td>
+              </tr>
+              <tr>
+                <td>2:00 PM</td>
+                <td>Explore Debrecen's historic streets</td>
+              </tr>
+              <tr>
+                <td>4:00 PM</td>
+                <td>Go ice skating</td>
+              </tr>
+              <tr>
+                <td>6:00 PM</td>
+                <td>Have dinner with friends</td>
+              </tr>
+              <tr>
+                <td>8:00 PM onwards</td>
+                <td>Join the city-center celebrations</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+
+          <h3>Option 3: Relaxed and alcohol-free New Year's Eve</h3>
+          <br />
+          <table class="w-full overflow-x-auto timeline-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Activity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>11:00 AM</td>
+                <td>Visit Aquaticum</td>
+              </tr>
+              <tr>
+                <td>3:00 PM</td>
+                <td>Enjoy coffee or hot chocolate with friends</td>
+              </tr>
+              <tr>
+                <td>5:00 PM</td>
+                <td>Prepare a multicultural dinner</td>
+              </tr>
+              <tr>
+                <td>8:00 PM</td>
+                <td>Play games or watch a movie</td>
+              </tr>
+              <tr>
+                <td>11:00 PM</td>
+                <td>Call your family and friends</td>
+              </tr>
+              <tr>
+                <td>12:00 AM</td>
+                <td>Welcome 2027 with your roommates</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <p>These are suggested schedules rather than organized university events. Adjust them according to venue availability, transport arrangements and your preferences.</p>
+        </div>
+        <br />
+
+        <div id="18">
+          <h2>Public Transport In Debrecen On New Year's Eve 2026</h2>
+          <br />
+          <p>Before heading out, make sure you know how you will return to your accommodation.</p>
+          <br />
+          <p>DKV has announced special public transport arrangements for the 2026/2027 holiday period.</p>
+          <br />
+
+          <h3>New Year's Eve transport arrangements</h3>
+          <br />
+          <p>On 31 December 2026, buses, trolleybuses and trams are scheduled to operate according to the school-break weekday timetable.</p>
+          <br />
+
+          <div class="bg-[#22C55E14] p-6 rounded-xl">
+            <p>During the evening celebration at Kossuth Square, Tram Lines 1 and 2 will operate in separate sections:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Nagállomás to Városháza and back.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Kálvin tér to Egyetem or Doberdó utca and back.</span></p>
+          </div>
+
+          <br />
+          <p>According to DKV's announcement, these temporary arrangements begin at 8:00 PM. The two tram lines are scheduled to run at 12-minute intervals until 2:00 AM.</p>
+          <br />
+          <p>Selected additional night bus and trolleybus departures are also planned.</p>
+          <br />
+          <p>For students living near the main university campus, the temporary Tram Line 1 service from Kálvin tér towards Egyetem is particularly relevant.</p>
+          <br />
+          <p>On 1 January 2027, public transport will operate according to the Sunday and public holiday timetable.</p>
+          <br />
+          <p>Always check the latest <a href="https://dkv.hu/en/news/1029/traffic-regulations-during-the-holiday-season" target="_blank" class="text-hyperlink">official DKV holiday transport announcement</a> before traveling.</p>
+          <br />
+          <p>Carry a valid transport ticket or pass and the identification required for any student discount.</p>
+        </div>
+        <br />
+
+        <div id="19">
+          <h2>What Should International Students Wear On New Year's Eve In Debrecen?</h2>
+          <br />
+          <p>December is part of the Hungarian winter, and temperatures can fall below freezing, particularly at night.</p>
+          <br />
+          <p>If you are coming from a warmer country, the winter weather may take some adjustment.</p>
+          <br />
+          <p>Outdoor celebrations at Kossuth Square can involve several hours of standing or walking in cold conditions.</p>
+          <br />
+
+          <div class="bg-[#F3F8FF] p-6 rounded-xl">
+            <p>We recommend wearing:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>A warm winter coat.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Thermal clothing or additional layers.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>A scarf.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Gloves.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>A winter hat.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Warm socks.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Comfortable shoes with good grip.</span></p>
+          </div>
+
+          <br />
+          <p>Carry a small power bank if you plan to spend several hours outside. Cold temperatures can reduce your phone's battery life.</p>
+          <br />
+          <p>Check the local weather forecast before leaving your accommodation, and take indoor breaks if you feel too cold.</p>
+        </div>
+        <br />
+
+        <div id="20">
+          <h2>Celebrating New Year's Eve Away From Home</h2>
+          <br />
+          <p>For many international students, New Year's Eve may be one of the first major celebrations spent away from family.</p>
+          <br />
+          <p>It is natural to miss familiar food, traditions and people during the holiday season.</p>
+          <br />
+          <p>You do not have to follow the same celebration plans as everyone else.</p>
+          <br />
+          <p>You might prefer calling your family, sharing a traditional meal with friends or spending a quiet evening in your accommodation.</p>
+          <br />
+          <p>Remember that Hungary may be several hours behind or ahead of your home country. You could celebrate your family's New Year through a video call and then welcome the New Year again at midnight in Debrecen.</p>
+          <br />
+          <p>If you are feeling isolated, reach out to your classmates, student community or the university's available student support services.</p>
+          <br />
+          <p>The University of Debrecen also provides <a href="https://edu.unideb.hu/p/contacts" target="_blank" class="text-hyperlink">mental health counseling and international student support contacts</a> for students who need additional guidance.</p>
+        </div>
+        <br />
+
+        <div id="21">
+          <h2>Safety Tips For International Students On New Year's Eve</h2>
+          <br />
+          <p>Planning ahead can help you enjoy the celebrations comfortably and safely.</p>
+          <br />
+
+          <div class="bg-[#8A38F514] p-6 rounded-xl">
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Arrange your return transport before leaving.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Stay with trusted friends when attending crowded events.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Keep your phone charged.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Carry appropriate identification and your student ID.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Keep your belongings secure.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Agree on a meeting point in case you become separated from your group.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Do not leave food or drinks unattended.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Avoid accepting drinks from strangers.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Stay away from fireworks and unsafe activities.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Respect local laws and public-space regulations.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Use licensed taxi services if needed.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Dress appropriately for the winter weather.</span></p>
+          </div>
+
+          <br />
+          <p>If you need emergency assistance in Hungary, call <strong>112</strong>, the European emergency number for police, ambulance and fire services.</p>
+          <br />
+          <p>You can find additional information on the <a href="https://www.police.hu/en/ugyintezes/mit-tegyek" target="_blank" class="text-hyperlink">official Hungarian Police website</a>.</p>
+        </div>
+        <br />
+
+        <div id="22">
+          <h2>Things To Remember Before New Year's Day</h2>
+          <br />
+          <p>New Year's Day, 1 January, is a public holiday in Hungary.</p>
+          <br />
+          <p>Many supermarkets, shops, banks and public offices will be closed or operate on reduced hours.</p>
+          <br />
+          <p>Before the holiday begins, consider purchasing groceries, drinking water, essential toiletries and any necessary medications.</p>
+          <br />
+          <p>If you plan to eat outside, check whether your chosen restaurant is open and whether advance booking is required.</p>
+          <br />
+          <p>University of Debrecen students should also remember that the holiday period overlaps with the examination season for many faculties.</p>
+          <br />
+          <p>Check your faculty's academic calendar and Neptun examination schedule before making travel or celebration plans.</p>
+          <br />
+          <p>Enjoy your break while allowing yourself enough time to prepare for upcoming academic commitments.</p>
+        </div>
+        <br />
+
+        <div id="23">
+          <h2>Welcome The New Year At The University Of Debrecen</h2>
+          <br />
+          <p>Studying abroad is about more than earning a degree. It is also about experiencing new cultures, building friendships and becoming part of an international community.</p>
+          <br />
+          <p>From the lively celebrations at Kossuth Square to peaceful winter walks through the Great Forest, Debrecen offers many ways to welcome the New Year.</p>
+          <br />
+          <p>Whether you choose to celebrate with hundreds of people in the city center or spend a quiet evening with your closest friends, make the occasion meaningful to you.</p>
+          <br />
+          <p>At the University of Debrecen, we are proud to welcome students from different countries, cultures and backgrounds.</p>
+          <br />
+          <p>If you are a prospective student considering Hungary as your study destination, we invite you to discover more about our academic programs, international student community and life in Debrecen.</p>
+          <br />
+          <p>Explore our <a href="https://southasia.edu.unideb.hu/blog/blog-details/september-2027-intake-at-university-of-debrecen-a-complete-guide/" target="_blank" class="text-hyperlink">September 2027 intake guide</a> to learn more about starting your studies at the University of Debrecen.</p>
+          <br />
+          <p>From all of us at the University of Debrecen South Asia Regional Office, we wish our students, alumni, staff and prospective students a happy, healthy and successful New Year.</p>
+          <br />
+          <p><strong>Boldog új évet! Happy New Year 2027!</strong></p>
+        </div>
+        <br />
+        
+        `
+
+
+  },
+  {
+    id: 116,
+    title: "Stipendium Hungaricum 2027/28: Deadline Extended",
+    blogTitle:
+      "Study at the University of Debrecen in 2027/28: Stipendium Hungaricum Scholarship Deadline Extended",
+    slug: "study-at-university-of-debrecen-in-2027-28-stipendium-hungaricum-scholarship-deadline-extended",  
+    author: "Ahsan Naseem",
+    authorpic: "/A.png",
+    date: "December 11, 2026",
+    readTime: "15 min read",
+    image:
+      "/new-blog-articles/Study at the University of Debrecen istipendium-hungaricum-scholarship-deadline-extended/Stipendium Hungaricum 2027 28 Deadline Extended-cover-page-image.jpg",
+    innerimage:
+      "/new-blog-articles/Study at the University of Debrecen istipendium-hungaricum-scholarship-deadline-extended/Stipendium Hungaricum 2027 28 Deadline Extended-innerpage-image.jpg",
+    comments: 4,
+    SEOdesc:
+      "The Stipendium Hungaricum Scholarship 2027/2028 deadline is extended to 1 February 2027. Check the official update, requirements, and application steps.",
+    SEOkeywords: "Stipendium Hungaricum deadline extension, Hungary scholarship 2027, University of Debrecen scholarship, Stipendium Hungaricum application deadline 2027",
+    tags: [],
+    robots: "index, follow",
+
+    idNavigator: [
+      {
+        id: "1",
+        label: "Stipendium Hungaricum Scholarship 2027/2028: Updated Application Deadline",
+        subheadings: [],
+      },
+      {
+        id: "2",
+        label: "Is The Stipendium Hungaricum Application Portal Still Open?",
+        subheadings: [],
+      },
+      {
+        id: "3",
+        label: "What Does The Scholarship Deadline Extension Mean For International Students?",
+        subheadings: [],
+      },
+      {
+        id: "4",
+        label: "What Does The Stipendium Hungaricum Scholarship Cover?",
+        subheadings: [],
+      },
+      {
+        id: "5",
+        label: "Study At The University Of Debrecen With The Stipendium Hungaricum Scholarship",
+        subheadings: [],
+      },
+      {
+        id: "6",
+        label: "How To Apply For The Stipendium Hungaricum Scholarship 2027/2028",
+        subheadings: [],
+      },
+      {
+        id: "7",
+        label: "Stipendium Hungaricum Scholarship Application Guides By Country",
+        subheadings: [],
+      },
+      {
+        id: "8",
+        label: "What Happens After You Submit Your Scholarship Application?",
+        subheadings: [],
+      },
+      {
+        id: "9",
+        label: "How Does The South Asia Regional Office, University Of Debrecen, Help You?",
+        subheadings: [],
+      },
+      {
+        id: "10",
+        label: "Ready To Apply For The Stipendium Hungaricum Scholarship?",
+        subheadings: [],
+      },
+      {
+        id: "FAQ",
+        label: "Frequently Asked Questions",
+        subheadings: [],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the new Stipendium Hungaricum Scholarship deadline for 2027/2028?",
+        answer:
+          "The application deadline has been extended to 1 February 2027, at 2:00 PM Central European Time (CET).",
+      },
+      {
+        question: "Has the Stipendium Hungaricum Scholarship deadline been officially extended?",
+        answer:
+          "Yes. The Tempus Public Foundation officially announced the deadline extension on 22 December 2026.",
+      },
+      {
+        question: "Can I apply while the Stipendium Hungaricum website is temporarily unavailable?",
+        answer:
+          "Yes. According to the official announcement, application resources will remain accessible through the online scholarship application platform during the temporary unavailability of the main website.",
+      },
+      {
+        question: "Does the deadline extension apply to all Sending Partners?",
+        answer:
+          "Not necessarily. The extension applies to the central Stipendium Hungaricum application deadline. You should confirm any separate deadlines with your respective Sending Partner.",
+      },
+      {
+        question: "Is there an application fee for the Stipendium Hungaricum Scholarship?",
+        answer:
+          "No. The scholarship application and admission process under the Stipendium Hungaricum Scholarship are free of charge.",
+      },
+      {
+        question: "Can I apply for Medicine at the University of Debrecen through the Stipendium Hungaricum Scholarship?",
+        answer:
+          "Yes, provided Medicine is an eligible study program under your Sending Partner's agreement with Hungary and you meet the relevant admission requirements.",
+      },
+      {
+        question: "Can I apply for two programs under the Stipendium Hungaricum Scholarship?",
+        answer:
+          "Yes. You can select up to two eligible study programs and rank them in order of preference.",
+      },
+      {
+        question: "When will classes begin for the 2027/2028 academic year?",
+        answer:
+          "Successful applicants are expected to begin their studies in September 2027.",
+      },
+    ],
+    content: `
+       <div id="">
+        <p>Are you planning to study in Hungary through the Stipendium Hungaricum Scholarship? You now have more time to prepare and submit your application.</p>
+        <br />
+        <p>On 22 December 2026, the Tempus Public Foundation officially announced that the application deadline for the <strong>Stipendium Hungaricum Scholarship 2027/2028 academic year has been extended to 1 February 2027, at 2:00 PM Central European Time (CET).</strong></p>
+        <br />
+        <p>The original deadline was 15 January 2027. This extension gives international students additional time to complete their applications, prepare supporting documents, and choose their preferred study programs.</p>
+        <br />
+        <p>If you are planning to study at the University of Debrecen in September 2027 through this Hungarian government scholarship, here is what you need to know about the latest announcement.</p>
+        <br />
+        <p><strong>Ready to start? </strong><a href="https://southasia.edu.unideb.hu/contact/" target="_blank"  class="text-hyperlink">Contact us</a> or email southasia@reps.unideb.hu.</p>
+      </div>
+      <br />
+
+      <div id="1">
+        <h2>Stipendium Hungaricum Scholarship 2027/2028: Updated Application Deadline</h2>
+        <p>The following are the important dates international applicants should keep in mind.</p>
+
+        <table class="w-full overflow-x-auto timeline-table">
+          <thead>
+            <tr>
+              <th>Details</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Academic year</td>
+              <td>2027/2028</td>
+            </tr>
+            <tr>
+              <td>Original application deadline</td>
+              <td>15 January 2027</td>
+            </tr>
+            <tr>
+              <td>Extended application deadline</td>
+              <td>1 February 2027</td>
+            </tr>
+            <tr>
+              <td>Application submission time</td>
+              <td>2:00 PM CET</td>
+            </tr>
+            <tr>
+              <td>Temporary website unavailability</td>
+              <td>23 December 2026 to 4 January 2027</td>
+            </tr>
+            <tr>
+              <td>Start of studies</td>
+              <td>September 2027</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <br />
+        <p>You can read the <a href="https://en.tka.hu/tempus_public_foundation_news/application-deadline-extended-to-1-february-2027-important-updates-for-applicants" target="_blank"  class="text-hyperlink">official deadline extension announcement</a> published by the Tempus Public Foundation.</p>
+        <br />
+        <p>Please note that your country's Sending Partner may have a separate application deadline. Always check its latest instructions before planning your submission.</p>
+      </div>
+
+      <br />
+
+        <div id="2">
+          <h2>Is The Stipendium Hungaricum Application Portal Still Open?</h2>
+          <br />
+          <p>As part of the official announcement, the Tempus Public Foundation also confirmed that the main Stipendium Hungaricum website will be temporarily unavailable from 23 December 2026 to 4 January 2027.</p>
+          <br />
+          <p>However, this does not mean that scholarship applications are closed.</p>
+          <br />
+          <p>The necessary application documents and information will remain available through the official online application platform during this period.</p>
+          <br />
+          <p>You can continue preparing your documents, exploring available study programs and completing your application through the <a href="https://apply.stipendiumhungaricum.hu/" target="_blank" class="text-hyperlink" >Stipendium Hungaricum Scholarship application portal</a>.</p>
+        </div>
+
+        <br />
+
+      <div id="3">
+        <h2>What Does The Scholarship Deadline Extension Mean For International Students?</h2>
+        <p>If you have not yet completed your application, this extension gives you more time to prepare. However, we recommend submitting your application as early as possible.</p>
+        <br />
+
+        <div class="bg-[#22C55E14] p-6 rounded-xl">
+          <p>You can use this additional time to:</p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Check your scholarship eligibility and Sending Partner requirements.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Explore available study programs at the University of Debrecen.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Prepare your academic certificates and transcripts.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Arrange translations and document attestations where required.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Complete your motivation letter.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Review your online application for missing information.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#22C55E] rounded-full mt-[5px] mr-2"></span><span>Complete any additional application steps required by your Sending Partner.</span></p>
+       
+          <br />
+          <p>If you are still working on your motivation letter, our guide on <a href="https://southasia.edu.unideb.hu/blog/blog-details/how-to-write-a-motivation-letter-for-the-stipendium-hungaricum-scholarship-(with-template-and-example)/" target="_blank" class="text-hyperlink">how to write a motivation letter for the Stipendium Hungaricum Scholarship</a> includes a template, an example and practical writing tips to help you get started.</p>
+       
+        </div>
+
+        <br />
+
+        <div id="4">
+          <h2>What Does The Stipendium Hungaricum Scholarship Cover?</h2>
+          <br />
+          <p>The Stipendium Hungaricum Scholarship is a Hungarian government scholarship that supports eligible international students who wish to pursue higher education in Hungary.</p>
+          <br />
+
+          <div class="bg-[#F3F8FF] p-6 rounded-xl">
+            <p>The scholarship provides:</p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Full tuition fee coverage.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>A monthly stipend.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>University dormitory accommodation or a contribution towards accommodation expenses.</span></p>
+            <br />
+            <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Medical insurance.</span></p>
+          </div>
+          <br />
+          <p>Scholarship recipients may still need additional funds to cover personal and living expenses in Hungary.</p>
+          <br />
+          <p>The scholarship application and university admission process under the Stipendium Hungaricum Scholarship are free of charge.</p>
+      </div>
+      <br />
+
+      <div id="5">
+
+        <h2>Study At The University Of Debrecen With The Stipendium Hungaricum Scholarship</h2>
+        <p>At the University of Debrecen, we welcome international students from around the world and offer scholarship-supported study opportunities across a wide range of academic fields.</p>
+        <br />
+        <p>Depending on your eligibility and the agreement between Hungary and your Sending Partner, you can explore bachelor's, master's, one-tier master's and doctoral programs.</p>
+        <br />
+
+        <div class="bg-[#8A38F514] p-6 rounded-xl">
+          <p>Available study fields include:</p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Medicine and Health Sciences</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Engineering</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Computer Science and Information Technology</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Business and Economics</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Agriculture</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Natural Sciences</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#8A38F5] rounded-full mt-[5px] mr-2"></span><span>Humanities</span></p>
+         </div>
+
+          <br />
+          <p>The availability of scholarship-supported programs varies by country. Before selecting a program, make sure it is available to applicants through your Sending Partner.</p>
+          <br />
+          <p>Visit our <a href="https://edu.unideb.hu/p/stipendium-hungaricum" target="_blank" class="text-hyperlink">official Stipendium Hungaricum Scholarship page</a> to explore scholarship opportunities at the University of Debrecen.</p>
+      </div>
+
+    <br />
+      <div id ="6">
+        <h2>How To Apply For The Stipendium Hungaricum Scholarship 2027/2028</h2>
+        <br />
+
+        <div class="bg-[#E57E0014] p-6 rounded-xl">
+          <p>If you have not started your application yet, follow these steps:</p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#FC791A] mr-2">1.</span><span>Check your eligibility through the official <a href="#">Stipendium Hungaricum Sending Partners directory</a>.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#FC791A] mr-2">2.</span><span>Create an account on the official scholarship application portal.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#FC791A] mr-2">3.</span><span>Select the University of Debrecen and choose up to two eligible study programs in order of preference.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#FC791A] mr-2">4.</span><span>Prepare and upload the required application documents.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#FC791A] mr-2">5.</span><span>Complete any additional application or nomination requirements set by your Sending Partner.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#FC791A] mr-2">6.</span><span>Review and submit your application before the applicable deadlines.</span></p>
+        </div>
+
+        <br />
+        <p>If you are applying exclusively for the Stipendium Hungaricum Scholarship, you do not need to submit a separate self-funded admission application to the University of Debrecen.</p>
+      </div>
+      <br />
+
+      <div id="7">
+        <h2>Stipendium Hungaricum Scholarship Application Guides By Country</h2>
+        <br />
+        <p>Although the Hungarian scholarship application deadline has been extended, the application process may differ depending on your citizenship and Sending Partner.</p>
+        <br />
+        <p>Some countries require applicants to register on an additional portal, complete an eligibility test or submit documents directly to their national scholarship authority.</p>
+        <br />
+        <p>To help you understand these requirements, we have prepared detailed application guides for students from different countries and regions.</p>
+        <br />
+
+        <table class="w-full overflow-x-auto timeline-table">
+          <thead>
+            <tr>
+              <th>Country or region</th>
+              <th>Application guide</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bangladesh</td>
+              <td><a href="https://southasia.edu.unideb.hu/blog/blog-details/stipendium-hungaricum-scholarship-process-for-bangladeshi-students-2027-28/" target="_blank" class="text-hyperlink">Stipendium Hungaricum Scholarship Process for Bangladeshi Students</a></td>
+            </tr>
+            <tr>
+              <td>India</td>
+              <td><a href="https://southasia.edu.unideb.hu/blog/blog-details/stipendium-hungaricum-scholarship-process-for-indian-students-2027-28/" target="_blank" class="text-hyperlink">Stipendium Hungaricum Scholarship Process for Indian Students</a></td>
+            </tr>
+            <tr>
+              <td>UAE and Middle East</td>
+              <td><a href="https://southasia.edu.unideb.hu/blog/blog-details/stipendium-hungaricum-scholarship-for-uae-and-middle-east-%28MENA%29-students-2027-28/" target="_blank" class="text-hyperlink">Stipendium Hungaricum Scholarship for UAE and Middle East (MENA) Students</a></td>
+            </tr>
+            <tr>
+              <td>Pakistan</td>
+              <td><a href="https://southasia.edu.unideb.hu/blog/blog-details/stipendium-hungaricum-scholarship-process-for-pakistani-students-HEC-application-guide-2027-28/" target="_blank" class="text-hyperlink">Stipendium Hungaricum Scholarship Process for Pakistani Students: HEC Application Guide</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <br />
+        <p>Students from other countries should refer to the official Sending Partners directory for their respective application requirements.</p>
+        <br />
+        <p>Always follow the latest official instructions for the 2027/2028 academic year, as country-specific requirements and deadlines may change.</p>
+      </div>
+          <br />
+      <div id="8">
+        <h2>What Happens After You Submit Your Scholarship Application?</h2>
+        <br />
+        <p>Submitting your application is the first stage of the scholarship selection process.</p>
+        <br />
+
+        <div class="bg-[#22C55E14] p-6 rounded-xl">
+          <p>After the application deadline, eligible applications go through several stages:</p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#22C55E] mr-2">1.</span><span><strong>Technical evaluation:</strong> The Tempus Public Foundation checks applications against the formal requirements.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#22C55E] mr-2">2.</span><span><strong>Sending Partner nomination:</strong> Your Sending Partner reviews eligible applications and nominates selected candidates.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#22C55E] mr-2">3.</span><span><strong>University evaluation:</strong> The University of Debrecen reviews nominated applications and informs eligible applicants about the relevant entrance examination or interview.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#22C55E] mr-2">4.</span><span><strong>Scholarship selection:</strong> The Tempus Public Foundation makes the final scholarship award decisions. The University of Debrecen reviews nominated applications and informs eligible applicants about the relevant entrance examination or interview.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start text-[14px] font-bold text-[#22C55E] mr-2">5.</span><span><strong>Preparation for Hungary:</strong> Successful applicants accept their scholarship offer and begin preparing for their studies.</span></p>
+        </div>
+
+        <br />
+        <p>Keep checking your registered email address and scholarship application portal for important updates throughout the selection process.</p>
+       </div>
+       <br />
+
+       <div id="9">
+        <h2>How Does The South Asia Regional Office, University Of Debrecen, Help You?</h2>
+        <p>At the University of Debrecen South Asia Regional Office, we understand that applying for an international scholarship can raise many questions.</p>
+      </div>
+      <br />
+
+      
+      <div id="">
+        <div class="bg-[#F3F8FF] p-6 rounded-xl">
+          <p>Our regional team supports prospective students with:</p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Scholarship eligibility guidance.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Academic program selection.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Country-specific application requirements.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Application document checklists.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Document review.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Motivation letter feedback.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Application submission guidance.</span></p>
+          <br />
+          <p class="flex items-start"><span class="flex shrink-0 self-start items-center justify-center h-2.5 w-2.5 text-[10px] font-bold bg-[#1877F7] rounded-full mt-[5px] mr-2"></span><span>Entrance examination and interview information.</span></p>
+          <br />
+        </div>
+          <p>You can learn more about <a href="https://southasia.edu.unideb.hu/blog/blog-details/how-the-south-asia-regional-office-helps-students-apply-for-the-stipendium-hungaricum-scholarship/" target="_blank" class="text-hyperlink">how the South Asia Regional Office helps students apply for the Stipendium Hungaricum Scholarship</a> in our detailed guide.</p>
+          <br />
+          <p>While we can guide you throughout the application process, receiving a scholarship depends on your eligibility, nomination, university evaluation, and the final selection decision.</p>
+        </div>
+        <br />
+      <div id="10">
+        <h2>Ready To Apply For The Stipendium Hungaricum Scholarship?</h2>
+        <br />
+        <p>The extended application deadline gives you another opportunity to complete your scholarship application for the 2027/2028 academic year.</p>
+        <br />
+        <p>Use this additional time to review your eligibility, prepare your documents, and select a study program that matches your academic interests and career goals.</p>
+        <br />
+        <p>If you are interested in studying at the University of Debrecen and need assistance with your scholarship application, our South Asia Regional Office team is here to guide you.</p>
+        <br />
+        <ul>
+          <li><a href="https://apply.stipendiumhungaricum.hu/" target="_blank" class="text-hyperlink">Apply for the Stipendium Hungaricum Scholarship</a></li>
+          <li><a href="https://southasia.edu.unideb.hu/" target="_blank" class="text-hyperlink">Contact the University of Debrecen South Asia Regional Office</a></li>
+        </ul>
+        <br />
+        <p>We look forward to welcoming you to the University of Debrecen.</p>
+        <br />
+      </div>
+
+        `
+
+  },
+
+  {
+    id: 115,
     title: "",
     blogTitle:
       "How to Apply to Debrecen Step by Step, Including the Application Fee",
@@ -40,7 +2628,7 @@ const newBlogsData = [
         label: "What Happens After You Apply",
         subheadings: [],
       },
-     
+
       {
         id: "5",
         label: "University of Debrecen Application Deadline 2027",
@@ -525,7 +3113,7 @@ const newBlogsData = [
         label: "How to Apply",
         subheadings: [],
       },
-     
+
       {
         id: "5",
         label: "Stipendium Hungaricum Scholarship for Master's Students",
