@@ -7,13 +7,13 @@ const newBlogsData = [
       slug: "how-to-plan-your-studies-at-the-university-of-debrecen-in-2027-a-complete-guide-for-international-students",
       author: "Ahsan Naseem",
       authorpic: "/A.png",
-      date: "December 11, 2026",
+      date: "December 30, 2026",
       readTime: "15 min read",
       image:
         "/new-blog-articles/how-to-plan-your-studies-at-the-universit-a-complete-guide-for-international-students/How to Plan Your Studies at the University of Debrecen.jpg",
       innerimage:
         "/new-blog-articles/how-to-plan-your-studies-at-the-universit-a-complete-guide-for-international-students/how Plan Your Studies_Inner_page-image.jpg",
-      comments: 4,
+      comments: 5,
       SEOdesc:
         "Planning to study at the University of Debrecen in 2027? Explore admission deadlines, scholarships, tuition fees, student visas and arrival preparation.",
       SEOkeywords: "University of Debrecen 2027 intake, study in Hungary 2027, University of Debrecen admissions, Hungary scholarships 2027, University of Debrecen application deadline",
@@ -753,7 +753,7 @@ const newBlogsData = [
       slug: "12-things-to-do-on-new-years-eve-in-debreven-a-guide-for-international-students",
       author: "Ahsan Naseem",
       authorpic: "/A.png",
-      date: "December 11, 2026",
+      date: "December 30, 2026",
       readTime: "15 min read",
       image:
         "/new-blog-articles/12-things-to-do-on-new-year's-eve-in-debrecen-a-guide-for-international-students/New Year's Eve in Debrecen 2026 27 Student Guide-cover-page-image.jpg",
@@ -2166,13 +2166,13 @@ const newBlogsData = [
     slug: "study-at-university-of-debrecen-in-2027-28-stipendium-hungaricum-scholarship-deadline-extended",  
     author: "Ahsan Naseem",
     authorpic: "/A.png",
-    date: "December 11, 2026",
+    date: "December 30, 2026",
     readTime: "15 min read",
     image:
       "/new-blog-articles/Study at the University of Debrecen istipendium-hungaricum-scholarship-deadline-extended/Stipendium Hungaricum 2027 28 Deadline Extended-cover-page-image.jpg",
     innerimage:
       "/new-blog-articles/Study at the University of Debrecen istipendium-hungaricum-scholarship-deadline-extended/Stipendium Hungaricum 2027 28 Deadline Extended-innerpage-image.jpg",
-    comments: 4,
+    comments: 6,
     SEOdesc:
       "The Stipendium Hungaricum Scholarship 2027/2028 deadline is extended to 1 February 2027. Check the official update, requirements, and application steps.",
     SEOkeywords: "Stipendium Hungaricum deadline extension, Hungary scholarship 2027, University of Debrecen scholarship, Stipendium Hungaricum application deadline 2027",
