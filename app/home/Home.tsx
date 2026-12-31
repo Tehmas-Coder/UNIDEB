@@ -34,7 +34,7 @@ const Home: React.FC = () => {
   return (
     <>
       <div className="bg-white font-nunito">
-        < div className="hidden lg:block">
+        < div className=" z-50 hidden lg:block">
           <TopNavBar transparent />
         </div>
 
@@ -45,8 +45,9 @@ const Home: React.FC = () => {
             muted
             loop
             playsInline
-            preload="auto"
-            poster="/path-to-your-poster-image.jpg"
+            // preload="auto"
+            preload="metadata"
+            poster="/unidebposter.png"
             style={{
               width: "100%",
               height: "100%",

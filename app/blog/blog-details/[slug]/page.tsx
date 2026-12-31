@@ -77,6 +77,15 @@ export async function generateStaticParams() {
 }
 
 const ArticleDetailPage = ({ params }: { params: { slug: string } }) => {
+
+  const { slug } = params;
+  const article = blogdata.articles.find((item) => item.slug === slug);
+  const newBlogArticle = newBlogsData.find((item) => item.slug === slug);
+
+  if (!article && !newBlogArticle) {
+    return <div>Article not found</div>;
+  }
+
   const replaceTextWithLinks = (text: any, links: any) => {
     if (!links) return text;
 
@@ -102,21 +111,6 @@ const ArticleDetailPage = ({ params }: { params: { slug: string } }) => {
     });
 
     return newText;
-  };
-
-  const { slug } = params;
-  const article = blogdata.articles.find((item) => item.slug === slug);
-  const newBlogArticle = newBlogsData.find((item) => item.slug === slug);
-
-  if (!article && !newBlogArticle) {
-    return <div>Article not found</div>;
-  }
-
-  const scrollToTop = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
   };
 
   return (
